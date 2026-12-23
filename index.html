@@ -1,0 +1,2751 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata -->
+  <title>VIKKA IT SOLUTION KURKHEDA | Mobile Apps, ERP Systems &amp; Web Development</title>
+  <meta name="description" content="VIKKA IT SOLUTION KURKHEDA builds custom Flutter mobile apps, bilingual retail ERP &amp; billing software, restaurant &amp; salon management platforms, modern websites and smart business automation solutions." />
+  <meta name="keywords" content="VIKKA IT Solution Kurkheda, software agency Kurkheda, mobile app development Maharashtra, Flutter apps, ERP software, retail billing app, Vargani Manager, Salon Adda, Vika Restaurant, Vikka Mobile ERP" />
+  <meta name="author" content="VIKKA IT SOLUTION KURKHEDA" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#171310" />
+  <link rel="canonical" href="https://vikkaitsolution.in" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vikkaitsolution.in" />
+  <meta property="og:site_name" content="VIKKA IT SOLUTION KURKHEDA" />
+  <meta property="og:title" content="VIKKA IT SOLUTION KURKHEDA — Digital Experiences That Grow Your Business" />
+  <meta property="og:description" content="Custom mobile applications, intelligent ERP &amp; billing systems, modern websites, and smart business automation built in Kurkheda, Maharashtra." />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:locale:alternate" content="mr_IN" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VIKKA IT SOLUTION KURKHEDA" />
+  <meta name="twitter:description" content="Mobile applications, ERP &amp; billing systems, modern websites and smart automation solutions." />
+
+  <!-- Inline SVG Brand Favicon (Orange + Cream Monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171310'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23F97316' stroke-opacity='0.45' stroke-width='2'/%3E%3Cpath d='M16 19l11.5 26h9L48 19h-8l-8 19-8-19z' fill='%23F97316'/%3E%3Ccircle cx='32' cy='21' r='3.5' fill='%23FFF8ED'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (English) + Noto Sans Devanagari (Marathi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: {
+              primary: '#171310',
+              secondary: '#211A16',
+              card: '#29211C',
+              elevated: '#33271F',
+            },
+            brand: {
+              orange: '#F97316',
+              secondary: '#EA580C',
+              soft: '#FDBA74',
+              cream: '#FFF8ED',
+              text: '#C9B9A8',
+              muted: '#A8998B',
+            },
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'system-ui', '-apple-system', 'sans-serif'],
+            mr: ['"Noto Sans Devanagari"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            card: '20px',
+            panel: '24px',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <style>
+    /* =====================================================================
+       VIKKA IT SOLUTION KURKHEDA — DESIGN TOKENS & PREMIUM CUSTOM STYLES
+       Palette: Warm Cream + Burnt Orange Dark Agency Aesthetic
+       ===================================================================== */
+    :root {
+      --bg-primary: #171310;
+      --bg-secondary: #211A16;
+      --bg-card: #29211C;
+      --bg-elevated: #33271F;
+      --orange-primary: #F97316;
+      --orange-secondary: #EA580C;
+      --orange-soft: #FDBA74;
+      --text-cream: #FFF8ED;
+      --text-secondary: #C9B9A8;
+      --text-muted: #A8998B;
+      --border-subtle: rgba(255, 255, 255, 0.09);
+      --border-orange: rgba(249, 115, 22, 0.38);
+      --glow-orange: rgba(249, 115, 22, 0.20);
+      --shadow-card: 0 20px 50px -24px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.06);
+      --shadow-glow: 0 18px 45px -16px rgba(249, 115, 22, 0.32);
+      --radius-sm: 16px;
+      --radius-md: 20px;
+      --radius-lg: 24px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg-primary);
+      color: var(--text-cream);
+      overflow-x: clip;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-cream);
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    /* Marathi Typography Refinement — proper Devanagari line-height & crisp ligatures */
+    html[lang="mr"] body {
+      font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', system-ui, sans-serif;
+      line-height: 1.72;
+    }
+
+    html[lang="mr"] h1,
+    html[lang="mr"] h2,
+    html[lang="mr"] h3,
+    html[lang="mr"] h4 {
+      letter-spacing: 0 !important;
+      line-height: 1.32 !important;
+    }
+
+    html[lang="mr"] .hero-title {
+      line-height: 1.24 !important;
+    }
+
+    /* Responsive Fluid Typography via CSS clamp() */
+    .hero-title {
+      font-size: clamp(2.15rem, 4.6vw + 0.65rem, 4.1rem);
+      line-height: 1.07;
+      letter-spacing: -0.032em;
+      font-weight: 800;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 2.8vw + 0.6rem, 2.9rem);
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      font-weight: 800;
+    }
+
+    .card-title {
+      font-size: clamp(1.125rem, 0.55vw + 0.95rem, 1.3rem);
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+    }
+
+    .body-lead {
+      font-size: clamp(1rem, 0.45vw + 0.88rem, 1.15rem);
+      line-height: 1.7;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #171310;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #33271F;
+      border-radius: 999px;
+      border: 2px solid #171310;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #EA580C;
+    }
+
+    /* Accessible Focus Ring */
+    :focus-visible {
+      outline: 2px solid var(--orange-primary);
+      outline-offset: 3px;
+      border-radius: 10px;
+    }
+
+    /* Orange Gradient Text & Surfaces */
+    .text-orange-gradient {
+      background: linear-gradient(115deg, #FFF8ED 0%, #FDBA74 28%, #F97316 68%, #EA580C 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    .text-warm-gradient {
+      background: linear-gradient(125deg, #FDBA74 0%, #F97316 55%, #EA580C 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    /* Ambient Lighting & Architectural Backdrop */
+    .ambient-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 248, 237, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 248, 237, 0.032) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 35%, transparent 100%);
+    }
+
+    .noise-overlay {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    }
+
+    .orange-orb {
+      background: radial-gradient(circle, rgba(249, 115, 22, 0.24) 0%, rgba(234, 88, 12, 0.09) 42%, transparent 72%);
+      filter: blur(42px);
+      pointer-events: none;
+    }
+
+    .cream-orb {
+      background: radial-gradient(circle, rgba(253, 186, 116, 0.14) 0%, rgba(249, 115, 22, 0.05) 45%, transparent 72%);
+      filter: blur(48px);
+      pointer-events: none;
+    }
+
+    /* Sticky Navbar Glassmorphism */
+    .navbar {
+      background: rgba(23, 19, 16, 0.62);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 248, 237, 0.07);
+      transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(23, 19, 16, 0.88);
+      border-bottom-color: rgba(249, 115, 22, 0.18);
+      box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.78);
+    }
+
+    .nav-link {
+      position: relative;
+      color: var(--text-secondary);
+      transition: color 0.22s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #FDBA74, #F97316);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text-cream);
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Glassmorphism & Elevated Premium Cards */
+    .glass-card {
+      background: linear-gradient(165deg, rgba(51, 39, 31, 0.58) 0%, rgba(41, 33, 28, 0.86) 52%, rgba(33, 26, 22, 0.94) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      position: relative;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.32s ease,
+                  box-shadow 0.32s ease,
+                  background-color 0.32s ease;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(155deg, rgba(253, 186, 116, 0.22), rgba(249, 115, 22, 0.04) 38%, transparent 72%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0.45;
+      pointer-events: none;
+      transition: opacity 0.32s ease;
+    }
+
+    .glass-card-hover:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-orange);
+      box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(249, 115, 22, 0.28), 0 0 38px -12px rgba(249, 115, 22, 0.25);
+    }
+
+    .glass-card-hover:hover::before {
+      opacity: 1;
+    }
+
+    /* Premium Orange Gradient Button */
+    .btn-primary {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 46px;
+      padding: 0.72rem 1.45rem;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: #171310;
+      background: linear-gradient(125deg, #FDBA74 0%, #F97316 48%, #EA580C 100%);
+      background-size: 180% 180%;
+      background-position: 0% 50%;
+      box-shadow: 0 12px 30px -10px rgba(249, 115, 22, 0.52), inset 0 1px 0 rgba(255, 248, 237, 0.52);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-position 0.4s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background-position: 100% 50%;
+      box-shadow: 0 18px 38px -10px rgba(249, 115, 22, 0.66), inset 0 1px 0 rgba(255, 248, 237, 0.65);
+    }
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 46px;
+      padding: 0.72rem 1.35rem;
+      border-radius: 16px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-cream);
+      background: rgba(51, 39, 31, 0.55);
+      border: 1px solid rgba(255, 248, 237, 0.14);
+      backdrop-filter: blur(10px);
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      border-color: rgba(249, 115, 22, 0.45);
+      background: rgba(51, 39, 31, 0.85);
+      box-shadow: 0 12px 26px -14px rgba(249, 115, 22, 0.35);
+    }
+
+    .btn-ghost-warm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.48rem;
+      min-height: 46px;
+      padding: 0.72rem 1.2rem;
+      border-radius: 16px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--orange-soft);
+      background: rgba(249, 115, 22, 0.08);
+      border: 1px solid rgba(249, 115, 22, 0.24);
+      transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+    }
+    .btn-ghost-warm:hover {
+      transform: translateY(-2px);
+      background: rgba(249, 115, 22, 0.16);
+      border-color: rgba(249, 115, 22, 0.5);
+      color: var(--text-cream);
+    }
+
+    /* Section Pill Eyebrow */
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--orange-soft);
+      background: rgba(249, 115, 22, 0.1);
+      border: 1px solid rgba(249, 115, 22, 0.26);
+    }
+    html[lang="mr"] .eyebrow-pill {
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 0.84rem;
+    }
+
+    /* Language Switcher */
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(41, 33, 28, 0.9);
+      border: 1px solid rgba(255, 248, 237, 0.12);
+    }
+    .lang-btn {
+      min-height: 32px;
+      padding: 0 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #FDBA74, #F97316);
+      color: #171310;
+      box-shadow: 0 4px 12px -4px rgba(249, 115, 22, 0.5);
+    }
+
+    /* 3D Isometric Hero Showcase Stage */
+    .hero-stage {
+      perspective: 1400px;
+    }
+    .dashboard-mockup {
+      transform: rotateY(-5deg) rotateX(3deg);
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+      box-shadow:
+        0 40px 80px -28px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(253, 186, 116, 0.18),
+        0 0 70px -20px rgba(249, 115, 22, 0.32);
+    }
+    .hero-stage:hover .dashboard-mockup {
+      transform: rotateY(-1deg) rotateX(1deg) translateY(-4px);
+    }
+    @media (max-width: 1023px) {
+      .dashboard-mockup {
+        transform: none;
+      }
+      .hero-stage:hover .dashboard-mockup {
+        transform: translateY(-3px);
+      }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(9px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+
+    .float-slow {
+      animation: floatSlow 6.5s ease-in-out infinite;
+    }
+    .float-reverse {
+      animation: floatReverse 7.5s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+
+    /* Section Divider Hairline */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(249, 115, 22, 0.25) 35%, rgba(253, 186, 116, 0.35) 50%, rgba(249, 115, 22, 0.25) 65%, transparent 100%);
+    }
+
+    /* Form Controls */
+    .form-input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0.78rem 1rem;
+      border-radius: 16px;
+      background: rgba(23, 19, 16, 0.72);
+      border: 1px solid rgba(255, 248, 237, 0.12);
+      color: var(--text-cream);
+      font-size: 0.95rem;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+    }
+    .form-input::placeholder {
+      color: var(--text-muted);
+      opacity: 0.85;
+    }
+    .form-input:hover {
+      border-color: rgba(253, 186, 116, 0.28);
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: var(--orange-primary);
+      background: rgba(23, 19, 16, 0.92);
+      box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.16);
+    }
+    .form-input.invalid {
+      border-color: #FB923C;
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.24);
+    }
+
+    select.form-input {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23FDBA74' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 44px;
+    }
+    select.form-input option {
+      background-color: #211A16;
+      color: #FFF8ED;
+    }
+
+    /* Technology Stack Pills */
+    .tech-pill-dark {
+      background: linear-gradient(145deg, rgba(41, 33, 28, 0.95), rgba(33, 26, 22, 0.95));
+      border: 1px solid rgba(249, 115, 22, 0.28);
+      color: var(--text-cream);
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease, background-color 0.24s ease;
+    }
+    .tech-pill-dark:hover {
+      transform: translateY(-3px);
+      border-color: rgba(249, 115, 22, 0.72);
+      box-shadow: 0 12px 26px -12px rgba(249, 115, 22, 0.42);
+    }
+
+    .tech-pill-cream {
+      background: #FFF8ED;
+      border: 1px solid rgba(253, 186, 116, 0.65);
+      color: #171310;
+      transition: transform 0.24s ease, background-color 0.24s ease, box-shadow 0.24s ease;
+    }
+    .tech-pill-cream:hover {
+      transform: translateY(-3px);
+      background: #FDBA74;
+      box-shadow: 0 12px 26px -12px rgba(253, 186, 116, 0.45);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.68s cubic-bezier(0.22, 1, 0.36, 1), transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 80ms; }
+    .reveal-delay-2 { transition-delay: 160ms; }
+    .reveal-delay-3 { transition-delay: 240ms; }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+    .mobile-menu.open {
+      max-height: 560px;
+      opacity: 1;
+    }
+
+    /* Modal Backdrop & Panel */
+    .modal-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.26s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-panel {
+      transform: translateY(18px) scale(0.97);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    /* Toast Notification */
+    .toast {
+      transform: translateY(28px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Floating WhatsApp Button (Recognizable Green Icon on Dark Glass) */
+    .wa-fab {
+      background: rgba(23, 19, 16, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(37, 211, 102, 0.42);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.8), 0 0 24px -8px rgba(37, 211, 102, 0.38);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+    .wa-fab:hover {
+      transform: translateY(-4px) scale(1.04);
+      border-color: rgba(37, 211, 102, 0.82);
+      box-shadow: 0 22px 46px -12px rgba(0, 0, 0, 0.9), 0 0 32px -6px rgba(37, 211, 102, 0.5);
+    }
+
+    /* Reduced Motion Accessibility Support */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .dashboard-mockup {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-[#171310] text-[#FFF8ED] selection:bg-[#F97316] selection:text-[#171310]">
+
+  <!-- Skip Navigation Link for Accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#F97316] focus:text-[#171310] focus:font-bold" data-i18n="skip_link">
+    Skip to main content
+  </a>
+
+  <!-- Global Subtle Grain Overlay -->
+  <div class="noise-overlay pointer-events-none fixed inset-0 z-0 opacity-60" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVIGATION BAR (Sticky + Backdrop Blur + EN/Marathi Switcher)
+       ===================================================================== -->
+  <header id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-[74px] gap-3">
+
+        <!-- Brand Logo / Wordmark -->
+        <a href="#home" class="flex items-center gap-3 shrink-0 group" aria-label="VIKKA IT SOLUTION KURKHEDA Home">
+          <div class="w-10 h-10 rounded-[14px] bg-gradient-to-br from-[#33271F] to-[#211A16] border border-[#F97316]/35 flex items-center justify-center shadow-[0_8px_24px_-10px_rgba(249,115,22,0.5)] group-hover:border-[#F97316]/70 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M6 8L14.5 28H21.5L30 8H23.6L18 21.8L12.4 8H6Z" fill="url(#vikkaGrad)"/>
+              <circle cx="18" cy="9.5" r="2.6" fill="#FFF8ED"/>
+              <defs>
+                <linearGradient id="vikkaGrad" x1="6" y1="8" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FDBA74"/>
+                  <stop offset="0.5" stop-color="#F97316"/>
+                  <stop offset="1" stop-color="#EA580C"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-[1.02rem] font-extrabold tracking-tight text-[#FFF8ED]">
+              VIKKA <span class="text-[#F97316]">IT</span>
+            </span>
+            <span class="block text-[0.65rem] font-semibold tracking-[0.14em] uppercase text-[#A8998B]" data-i18n="brand_sub">
+              Solution Kurkheda
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_home">Home</a>
+          <a href="#products" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_products">Products</a>
+          <a href="#services" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_services">Services</a>
+          <a href="#tech-stack" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_tech">Tech Stack</a>
+          <a href="#about" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_about">About Us</a>
+          <a href="#contact" class="nav-link text-[0.9rem] font-medium" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <!-- Right Controls: Language Switcher + CTA + Hamburger -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Bilingual EN | मराठी Switcher -->
+          <div class="lang-toggle" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="mr" aria-pressed="false">मराठी</button>
+          </div>
+
+          <!-- Get a Quote CTA (Desktop & Tablet) -->
+          <a href="#contact" class="hidden sm:inline-flex btn-primary !min-h-[42px] !py-2 !px-4 !text-[0.86rem]">
+            <span data-i18n="nav_cta">Get a Quote</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-[14px] bg-[#29211C] border border-white/10 text-[#FFF8ED] hover:border-[#F97316]/50 transition-colors"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <i data-lucide="menu" id="menuOpenIcon" class="w-5 h-5"></i>
+            <i data-lucide="x" id="menuCloseIcon" class="w-5 h-5 hidden"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileMenu" class="mobile-menu lg:hidden" aria-hidden="true">
+        <nav class="py-4 px-2 mt-1 mb-3 rounded-[20px] bg-[#211A16]/95 border border-white/10 shadow-2xl flex flex-col gap-1" aria-label="Mobile Navigation">
+          <a href="#home" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_home">Home</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <a href="#products" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_products">Products</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <a href="#services" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_services">Services</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <a href="#tech-stack" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_tech">Tech Stack</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <a href="#about" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_about">About Us</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <a href="#contact" class="mobile-nav-link min-h-[46px] flex items-center justify-between px-4 rounded-[14px] text-[#FFF8ED] hover:bg-[#33271F] font-medium transition-colors">
+            <span data-i18n="nav_contact">Contact</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-[#A8998B]"></i>
+          </a>
+          <div class="pt-2 px-2">
+            <a href="#contact" class="mobile-nav-link btn-primary w-full">
+              <span data-i18n="nav_cta">Get a Quote</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="relative z-10">
+
+    <!-- =====================================================================
+         HERO SECTION (Two-Column Layout + 3D Software Dashboard Showcase)
+         ===================================================================== -->
+    <section id="home" class="relative pt-28 pb-16 sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28 overflow-x-clip">
+      <!-- Ambient Backdrop -->
+      <div class="ambient-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+      <div class="orange-orb absolute -top-24 -left-24 w-[420px] h-[420px] sm:w-[560px] sm:h-[560px]" aria-hidden="true"></div>
+      <div class="cream-orb absolute top-28 right-[-8%] w-[360px] h-[360px] sm:w-[520px] sm:h-[520px]" aria-hidden="true"></div>
+
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Column: Copy & CTAs -->
+          <div class="lg:col-span-6 space-y-6 sm:space-y-7 text-left">
+            <div class="eyebrow-pill reveal is-visible">
+              <span class="w-2 h-2 rounded-full bg-[#F97316] pulse-dot"></span>
+              <span data-i18n="hero_badge">Kurkheda, Maharashtra · Software Agency</span>
+            </div>
+
+            <h1 class="hero-title text-[#FFF8ED] reveal is-visible" data-i18n-html="hero_headline">
+              Building <span class="text-orange-gradient">Digital Experiences</span> That <span class="text-warm-gradient">Grow Your Business.</span>
+            </h1>
+
+            <p class="body-lead text-[#C9B9A8] max-w-[560px] reveal is-visible" data-i18n="hero_subtitle">
+              We transform business ideas into powerful mobile applications, intelligent ERP systems, modern websites and smart automation solutions.
+            </p>
+
+            <!-- CTA Button Group -->
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-2 reveal is-visible">
+              <a href="#products" class="btn-primary w-full sm:w-auto">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+                <span data-i18n="hero_cta_products">Explore Products</span>
+              </a>
+              <a href="#contact" class="btn-secondary w-full sm:w-auto">
+                <i data-lucide="sparkles" class="w-4 h-4 text-[#FDBA74]"></i>
+                <span data-i18n="hero_cta_start">Start Your Project</span>
+              </a>
+              <a href="https://wa.me/918007729053?text=Hello%20VIKKA%20IT%20SOLUTION%20KURKHEDA%2C%20I%20would%20like%20to%20discuss%20a%20digital%20project." target="_blank" rel="noopener noreferrer" class="btn-ghost-warm w-full sm:w-auto">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="hero_cta_whatsapp">Chat on WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Verified Capabilities Strip -->
+            <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-[0.86rem] text-[#A8998B] border-t border-white/[0.08] reveal is-visible">
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#F97316]"></i>
+                <span data-i18n="hero_trust_1">Flutter Android &amp; iOS</span>
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#F97316]"></i>
+                <span data-i18n="hero_trust_2">English &amp; मराठी Ready</span>
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#F97316]"></i>
+                <span data-i18n="hero_trust_3">UPI, Razorpay &amp; WhatsApp</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive 3D-Style Software Suite Mockup -->
+          <div class="lg:col-span-6 relative hero-stage pt-4 pb-8 sm:px-4">
+
+            <!-- Abstract Glowing 3D Geometric SVG Ring Behind Mockup -->
+            <svg class="hidden sm:block pointer-events-none absolute -top-10 -right-8 w-56 h-56 opacity-45" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+              <circle cx="110" cy="110" r="88" stroke="url(#ringGrad1)" stroke-width="1" stroke-dasharray="6 8"/>
+              <circle cx="110" cy="110" r="62" stroke="url(#ringGrad2)" stroke-width="1.2"/>
+              <path d="M110 14L120 34L100 34Z" fill="#F97316" fill-opacity="0.5"/>
+              <defs>
+                <linearGradient id="ringGrad1" x1="22" y1="22" x2="198" y2="198" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FDBA74" stop-opacity="0.8"/>
+                  <stop offset="1" stop-color="#EA580C" stop-opacity="0.05"/>
+                </linearGradient>
+                <linearGradient id="ringGrad2" x1="48" y1="48" x2="172" y2="172" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F97316" stop-opacity="0.55"/>
+                  <stop offset="1" stop-color="#FFF8ED" stop-opacity="0.04"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Main Software Suite Dashboard Mockup -->
+            <div class="dashboard-mockup relative rounded-[24px] bg-gradient-to-br from-[#29211C]/95 via-[#211A16]/98 to-[#171310] border border-[#FDBA74]/20 p-4 sm:p-6 overflow-hidden">
+              <!-- Inner top sheen -->
+              <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#FDBA74]/55 to-transparent"></div>
+              <div class="pointer-events-none absolute -top-20 right-0 w-56 h-56 rounded-full bg-[#F97316]/15 blur-3xl"></div>
+
+              <!-- Window Header -->
+              <div class="flex items-center justify-between pb-4 mb-4 border-b border-white/[0.08]">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#F97316]"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#FDBA74]/70"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#A8998B]/40"></span>
+                  <span class="ml-2 text-[0.75rem] font-semibold text-[#C9B9A8] tracking-wide" data-i18n="mock_header">
+                    VIKKA Product Suite
+                  </span>
+                </div>
+                <span class="text-[0.68rem] font-semibold px-2.5 py-1 rounded-full bg-[#F97316]/12 text-[#FDBA74] border border-[#F97316]/25" data-i18n="mock_badge">
+                  UI Preview
+                </span>
+              </div>
+
+              <!-- Product Modules Mini Grid inside Mockup -->
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="rounded-[16px] bg-[#171310]/80 border border-white/[0.08] p-3.5 hover:border-[#F97316]/40 transition-colors">
+                  <div class="flex items-center justify-between mb-2">
+                    <div class="w-8 h-8 rounded-[10px] bg-[#F97316]/15 flex items-center justify-center text-[#F97316]">
+                      <i data-lucide="wallet" class="w-4 h-4"></i>
+                    </div>
+                    <span class="text-[0.65rem] font-semibold text-[#FDBA74]" data-i18n="mock_status_live">Live</span>
+                  </div>
+                  <p class="text-[0.82rem] font-bold text-[#FFF8ED] leading-snug" data-i18n="prod1_title">Vargani Manager</p>
+                  <p class="text-[0.7rem] text-[#A8998B] mt-0.5" data-i18n="mock_p1_sub">UPI QR &amp; PDF Receipts</p>
+                </div>
+
+                <div class="rounded-[16px] bg-[#171310]/80 border border-white/[0.08] p-3.5 hover:border-[#F97316]/40 transition-colors">
+                  <div class="flex items-center justify-between mb-2">
+                    <div class="w-8 h-8 rounded-[10px] bg-[#F97316]/15 flex items-center justify-center text-[#F97316]">
+                      <i data-lucide="scissors" class="w-4 h-4"></i>
+                    </div>
+                    <span class="text-[0.65rem] font-semibold text-[#FDBA74]" data-i18n="mock_status_app">App</span>
+                  </div>
+                  <p class="text-[0.82rem] font-bold text-[#FFF8ED] leading-snug" data-i18n="prod2_title">Salon Adda</p>
+                  <p class="text-[0.7rem] text-[#A8998B] mt-0.5" data-i18n="mock_p2_sub">Queue &amp; Bookings</p>
+                </div>
+
+                <div class="rounded-[16px] bg-[#171310]/80 border border-white/[0.08] p-3.5 hover:border-[#F97316]/40 transition-colors">
+                  <div class="flex items-center justify-between mb-2">
+                    <div class="w-8 h-8 rounded-[10px] bg-[#F97316]/15 flex items-center justify-center text-[#F97316]">
+                      <i data-lucide="utensils" class="w-4 h-4"></i>
+                    </div>
+                    <span class="text-[0.65rem] font-semibold text-[#FDBA74]" data-i18n="mock_status_kot">KOT</span>
+                  </div>
+                  <p class="text-[0.82rem] font-bold text-[#FFF8ED] leading-snug" data-i18n="prod3_title">Vika Restaurant</p>
+                  <p class="text-[0.7rem] text-[#A8998B] mt-0.5" data-i18n="mock_p3_sub">Digital Menu &amp; Tables</p>
+                </div>
+
+                <div class="rounded-[16px] bg-gradient-to-br from-[#33271F] to-[#211A16] border border-[#F97316]/35 p-3.5">
+                  <div class="flex items-center justify-between mb-2">
+                    <div class="w-8 h-8 rounded-[10px] bg-[#F97316] flex items-center justify-center text-[#171310]">
+                      <i data-lucide="scan-barcode" class="w-4 h-4"></i>
+                    </div>
+                    <span class="text-[0.65rem] font-bold text-[#FDBA74]" data-i18n="mock_status_erp">ERP</span>
+                  </div>
+                  <p class="text-[0.82rem] font-bold text-[#FFF8ED] leading-snug" data-i18n="mock_p4_short">Vikka Mobile ERP</p>
+                  <p class="text-[0.7rem] text-[#C9B9A8] mt-0.5" data-i18n="mock_p4_sub">Billing &amp; Thermal Print</p>
+                </div>
+              </div>
+
+              <!-- Architecture Bar Visualization (Pure SVG — No invented metrics) -->
+              <div class="rounded-[16px] bg-[#171310]/85 border border-white/[0.08] p-4">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-[0.76rem] font-semibold text-[#FFF8ED]" data-i18n="mock_workflow_title">Integrated Delivery Workflow</span>
+                  <span class="text-[0.68rem] text-[#FDBA74] font-medium">Flutter · Cloud · API</span>
+                </div>
+                <div class="flex items-end gap-2 h-16 px-1" aria-hidden="true">
+                  <div class="flex-1 rounded-t-[8px] bg-[#33271F] border-t border-[#FDBA74]/30 h-[42%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-[#33271F] border-t border-[#F97316]/40 h-[60%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-gradient-to-t from-[#EA580C]/45 to-[#F97316]/85 h-[52%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-gradient-to-t from-[#EA580C]/55 to-[#FDBA74] h-[78%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-gradient-to-t from-[#EA580C]/65 to-[#F97316] h-[68%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-gradient-to-t from-[#F97316] to-[#FDBA74] h-[94%]"></div>
+                  <div class="flex-1 rounded-t-[8px] bg-gradient-to-t from-[#EA580C] to-[#FFF8ED] h-[84%]"></div>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-white/[0.06] flex flex-wrap items-center justify-between gap-2 text-[0.7rem] text-[#A8998B]">
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#F97316]"></span>
+                    <span data-i18n="mock_step_1">UI/UX &amp; Architecture</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FDBA74]"></span>
+                    <span data-i18n="mock_step_2">App &amp; API Build</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFF8ED]"></span>
+                    <span data-i18n="mock_step_3">Launch &amp; Support</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Card 1: Bilingual Feature -->
+            <div class="hidden sm:flex float-slow items-center gap-3 absolute -bottom-2 -left-4 lg:-left-8 rounded-[18px] bg-[#29211C]/95 backdrop-blur-xl border border-[#F97316]/35 px-4 py-3 shadow-[0_20px_45px_-18px_rgba(0,0,0,0.9)]">
+              <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/18 text-[#FDBA74] flex items-center justify-center shrink-0">
+                <i data-lucide="languages" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-[0.78rem] font-bold text-[#FFF8ED] leading-tight" data-i18n="float_bilingual_title">EN &amp; मराठी Ready</p>
+                <p class="text-[0.68rem] text-[#A8998B]" data-i18n="float_bilingual_sub">Seamless regional UX</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: Smart Payments -->
+            <div class="hidden sm:flex float-reverse items-center gap-3 absolute -top-2 -right-2 lg:-right-6 rounded-[18px] bg-[#29211C]/95 backdrop-blur-xl border border-[#FDBA74]/30 px-4 py-3 shadow-[0_20px_45px_-18px_rgba(0,0,0,0.9)]">
+              <div class="w-9 h-9 rounded-[12px] bg-gradient-to-br from-[#FDBA74] to-[#F97316] text-[#171310] flex items-center justify-center shrink-0">
+                <i data-lucide="zap" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-[0.78rem] font-bold text-[#FFF8ED] leading-tight" data-i18n="float_pay_title">UPI &amp; Razorpay</p>
+                <p class="text-[0.68rem] text-[#A8998B]" data-i18n="float_pay_sub">Instant payment flows</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider max-w-[1320px] mx-auto"></div>
+
+    <!-- =====================================================================
+         FLAGSHIP PRODUCTS — 4 PREMIUM RESPONSIVE CARDS
+         ===================================================================== -->
+    <section id="products" class="py-20 sm:py-24 lg:py-28 relative overflow-x-clip">
+      <div class="orange-orb absolute top-20 right-[-10%] w-[440px] h-[440px] opacity-60" aria-hidden="true"></div>
+
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="max-w-[700px] mb-12 sm:mb-16 reveal">
+          <div class="eyebrow-pill mb-4">
+            <i data-lucide="box" class="w-3.5 h-3.5"></i>
+            <span data-i18n="products_eyebrow">Flagship Products</span>
+          </div>
+          <h2 class="section-title text-[#FFF8ED] mb-4" data-i18n-html="products_title">
+            Purpose-Built Apps for <span class="text-warm-gradient">Real Businesses</span>
+          </h2>
+          <p class="body-lead text-[#C9B9A8]" data-i18n="products_subtitle">
+            Explore our four ready-to-deploy digital products engineered for community organizations, salons, restaurants, and retail stores.
+          </p>
+        </div>
+
+        <!-- 4-Card Responsive Product Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+          <!-- PRODUCT 1: Vargani Manager -->
+          <article class="glass-card glass-card-hover p-6 flex flex-col h-full reveal">
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-[16px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#FDBA74] shrink-0">
+                <i data-lucide="wallet" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[0.7rem] font-bold px-2.5 py-1 rounded-full bg-[#F97316]/12 text-[#FDBA74] border border-[#F97316]/28 whitespace-nowrap" data-i18n="prod1_badge">
+                Smart Management
+              </span>
+            </div>
+
+            <h3 class="card-title font-bold text-[#FFF8ED] mb-2" data-i18n="prod1_title">Vargani Manager</h3>
+            <p class="text-[0.88rem] text-[#C9B9A8] leading-relaxed mb-5" data-i18n="prod1_desc">
+              Festival contribution and expense management application built for transparent mandal operations.
+            </p>
+
+            <ul class="space-y-2.5 text-[0.84rem] text-[#C9B9A8] mb-6 flex-grow" id="prod1-features">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f1">Multi-user Mandal Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f2">Contribution Collection</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f3">Expense Tracking</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f4">PDF Receipts</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f5">UPI QR Payments</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f6">WhatsApp Sharing</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod1_f7">Financial Reports</span>
+              </li>
+            </ul>
+
+            <div class="pt-4 border-t border-white/[0.08] flex flex-col gap-2.5 mt-auto">
+              <button type="button" class="open-product-modal btn-primary w-full !min-h-[44px] !py-2.5 !text-[0.86rem]" data-product="vargani">
+                <span data-i18n="btn_product_details">Product Details</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <a href="https://varganimanager.in" target="_blank" rel="noopener noreferrer" class="btn-ghost-warm w-full !min-h-[42px] !py-2 !text-[0.82rem]">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span>varganimanager.in</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PRODUCT 2: Salon Adda -->
+          <article class="glass-card glass-card-hover p-6 flex flex-col h-full reveal reveal-delay-1">
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-[16px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#FDBA74] shrink-0">
+                <i data-lucide="scissors" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[0.7rem] font-bold px-2.5 py-1 rounded-full bg-[#F97316]/12 text-[#FDBA74] border border-[#F97316]/28 whitespace-nowrap" data-i18n="prod2_badge">
+                Business Automation
+              </span>
+            </div>
+
+            <h3 class="card-title font-bold text-[#FFF8ED] mb-2" data-i18n="prod2_title">Salon Adda</h3>
+            <p class="text-[0.88rem] text-[#C9B9A8] leading-relaxed mb-5" data-i18n="prod2_desc">
+              Salon queue management and appointment booking application designed to eliminate waiting bottlenecks.
+            </p>
+
+            <ul class="space-y-2.5 text-[0.84rem] text-[#C9B9A8] mb-6 flex-grow">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f1">Online Appointment Booking</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f2">Customer Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f3">Queue Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f4">Service Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f5">Razorpay Integration</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod2_f6">Business Dashboard</span>
+              </li>
+            </ul>
+
+            <div class="pt-4 border-t border-white/[0.08] mt-auto">
+              <button type="button" class="open-product-modal btn-primary w-full !min-h-[44px] !py-2.5 !text-[0.86rem]" data-product="salon">
+                <span data-i18n="btn_product_details">Product Details</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUCT 3: Vika Restaurant -->
+          <article class="glass-card glass-card-hover p-6 flex flex-col h-full reveal reveal-delay-2">
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-[16px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#FDBA74] shrink-0">
+                <i data-lucide="utensils-crossed" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[0.7rem] font-bold px-2.5 py-1 rounded-full bg-[#F97316]/12 text-[#FDBA74] border border-[#F97316]/28 whitespace-nowrap" data-i18n="prod3_badge">
+                Restaurant Management
+              </span>
+            </div>
+
+            <h3 class="card-title font-bold text-[#FFF8ED] mb-2" data-i18n="prod3_title">Vika Restaurant</h3>
+            <p class="text-[0.88rem] text-[#C9B9A8] leading-relaxed mb-5" data-i18n="prod3_desc">
+              Complete restaurant management and customer ordering system from table menu to kitchen and billing.
+            </p>
+
+            <ul class="space-y-2.5 text-[0.84rem] text-[#C9B9A8] mb-6 flex-grow">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f1">Kitchen Order Ticket (KOT)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f2">Digital Menu</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f3">Customer Ordering</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f4">Table Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f5">Order Tracking</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod3_f6">Billing &amp; Reports</span>
+              </li>
+            </ul>
+
+            <div class="pt-4 border-t border-white/[0.08] mt-auto">
+              <button type="button" class="open-product-modal btn-primary w-full !min-h-[44px] !py-2.5 !text-[0.86rem]" data-product="restaurant">
+                <span data-i18n="btn_product_details">Product Details</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUCT 4: Vikka Mobile ERP & Retail Billing -->
+          <article class="glass-card glass-card-hover p-6 flex flex-col h-full border-[#F97316]/25 reveal reveal-delay-3">
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div class="w-12 h-12 rounded-[16px] bg-gradient-to-br from-[#FDBA74] via-[#F97316] to-[#EA580C] flex items-center justify-center text-[#171310] shadow-[0_10px_26px_-10px_rgba(249,115,22,0.7)] shrink-0">
+                <i data-lucide="scan-barcode" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[0.7rem] font-bold px-2.5 py-1 rounded-full bg-[#F97316]/20 text-[#FFF8ED] border border-[#F97316]/45 whitespace-nowrap" data-i18n="prod4_badge">
+                Flagship ERP
+              </span>
+            </div>
+
+            <h3 class="card-title font-bold text-[#FFF8ED] mb-2" data-i18n="prod4_title">Vikka Mobile ERP &amp; Retail Billing</h3>
+            <p class="text-[0.88rem] text-[#C9B9A8] leading-relaxed mb-5" data-i18n="prod4_desc">
+              Bilingual retail billing and inventory application engineered for fast everyday shop management.
+            </p>
+
+            <ul class="space-y-2.5 text-[0.84rem] text-[#C9B9A8] mb-6 flex-grow">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f1">Marathi &amp; English Interface</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f2">Retail Billing</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f3">Inventory Management</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f4">Barcode Scanning</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f5">Bluetooth Thermal Printing</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f6">Sales &amp; Purchase Reports</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="prod4_f7">Customer Ledger</span>
+              </li>
+            </ul>
+
+            <div class="pt-4 border-t border-white/[0.08] mt-auto">
+              <button type="button" class="open-product-modal btn-primary w-full !min-h-[44px] !py-2.5 !text-[0.86rem]" data-product="erp">
+                <span data-i18n="btn_product_details">Product Details</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider max-w-[1320px] mx-auto"></div>
+
+    <!-- =====================================================================
+         SERVICES SECTION — 4 PREMIUM SERVICE CARDS
+         ===================================================================== -->
+    <section id="services" class="py-20 sm:py-24 lg:py-28 bg-[#211A16]/55 relative overflow-x-clip">
+      <div class="cream-orb absolute bottom-0 left-[-10%] w-[460px] h-[460px] opacity-60" aria-hidden="true"></div>
+
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 sm:mb-16 reveal">
+          <div class="max-w-[650px]">
+            <div class="eyebrow-pill mb-4">
+              <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+              <span data-i18n="services_eyebrow">What We Build</span>
+            </div>
+            <h2 class="section-title text-[#FFF8ED]" data-i18n-html="services_title">
+              End-to-End <span class="text-warm-gradient">Digital Engineering</span>
+            </h2>
+          </div>
+          <p class="text-[#C9B9A8] max-w-[440px] text-[0.98rem] leading-relaxed" data-i18n="services_subtitle">
+            From mobile interfaces and responsive web platforms to payment automation and custom ERP systems built for reliability.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Service 1 -->
+          <article class="glass-card glass-card-hover p-7 sm:p-8 flex flex-col sm:flex-row items-start gap-5 reveal">
+            <div class="w-14 h-14 rounded-[18px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#F97316] shrink-0">
+              <i data-lucide="smartphone" class="w-7 h-7"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-[1.22rem] font-bold text-[#FFF8ED]" data-i18n="srv1_title">Custom Mobile App Development</h3>
+                <span class="text-[0.72rem] font-bold text-[#FDBA74]/80 font-mono">01</span>
+              </div>
+              <p class="text-[#C9B9A8] text-[0.94rem] leading-relaxed mb-4" data-i18n="srv1_desc">
+                Android &amp; iOS applications crafted using Flutter with fluid performance, clean architecture, offline readiness, and native device integrations.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#FDBA74]">Flutter</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">Android &amp; iOS</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">Riverpod</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="glass-card glass-card-hover p-7 sm:p-8 flex flex-col sm:flex-row items-start gap-5 reveal reveal-delay-1">
+            <div class="w-14 h-14 rounded-[18px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#F97316] shrink-0">
+              <i data-lucide="globe" class="w-7 h-7"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-[1.22rem] font-bold text-[#FFF8ED]" data-i18n="srv2_title">Web Development</h3>
+                <span class="text-[0.72rem] font-bold text-[#FDBA74]/80 font-mono">02</span>
+              </div>
+              <p class="text-[#C9B9A8] text-[0.94rem] leading-relaxed mb-4" data-i18n="srv2_desc">
+                Fast, responsive business websites, agency portfolios, landing pages, and full-featured web applications engineered for clarity and SEO.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#FDBA74]">Next.js</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">Tailwind CSS</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="glass-card glass-card-hover p-7 sm:p-8 flex flex-col sm:flex-row items-start gap-5 reveal">
+            <div class="w-14 h-14 rounded-[18px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#F97316] shrink-0">
+              <i data-lucide="receipt" class="w-7 h-7"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-[1.22rem] font-bold text-[#FFF8ED]" data-i18n="srv3_title">ERP &amp; Billing Software</h3>
+                <span class="text-[0.72rem] font-bold text-[#FDBA74]/80 font-mono">03</span>
+              </div>
+              <p class="text-[#C9B9A8] text-[0.94rem] leading-relaxed mb-4" data-i18n="srv3_desc">
+                Custom billing, inventory management, customer ledgers, barcode scanning, thermal printing, and complete business management systems.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#FDBA74]">PostgreSQL</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">Supabase</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="glass-card glass-card-hover p-7 sm:p-8 flex flex-col sm:flex-row items-start gap-5 reveal reveal-delay-1">
+            <div class="w-14 h-14 rounded-[18px] bg-gradient-to-br from-[#F97316]/25 to-[#EA580C]/10 border border-[#F97316]/35 flex items-center justify-center text-[#F97316] shrink-0">
+              <i data-lucide="workflow" class="w-7 h-7"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-[1.22rem] font-bold text-[#FFF8ED]" data-i18n="srv4_title">Payment &amp; Automation Integration</h3>
+                <span class="text-[0.72rem] font-bold text-[#FDBA74]/80 font-mono">04</span>
+              </div>
+              <p class="text-[#C9B9A8] text-[0.94rem] leading-relaxed mb-4" data-i18n="srv4_desc">
+                Seamless integration with UPI QR payments, Razorpay gateways, automated WhatsApp notifications, and custom REST APIs to streamline workflows.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#FDBA74]">UPI &amp; Razorpay</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">WhatsApp</span>
+                <span class="text-[0.74rem] font-semibold px-3 py-1 rounded-full bg-[#171310]/80 border border-white/[0.08] text-[#C9B9A8]">REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider max-w-[1320px] mx-auto"></div>
+
+    <!-- =====================================================================
+         ABOUT VIKKA IT + VERIFIED FACTS SECTION
+         ===================================================================== -->
+    <section id="about" class="py-20 sm:py-24 lg:py-28 relative overflow-x-clip">
+      <div class="orange-orb absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] opacity-35" aria-hidden="true"></div>
+
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left: Company Intro & Pillars -->
+          <div class="lg:col-span-6 space-y-6 reveal">
+            <div class="eyebrow-pill">
+              <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+              <span data-i18n="about_eyebrow">About VIKKA IT</span>
+            </div>
+
+            <h2 class="section-title text-[#FFF8ED]" data-i18n-html="about_title">
+              Technology That <span class="text-warm-gradient">Simplifies Business.</span>
+            </h2>
+
+            <p class="body-lead text-[#C9B9A8]" data-i18n="about_desc">
+              VIKKA IT SOLUTION KURKHEDA builds practical digital products that help businesses work smarter, manage operations efficiently and grow with technology.
+            </p>
+
+            <!-- Focus Capabilities Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+              <div class="flex items-center gap-3 p-3.5 rounded-[16px] bg-[#29211C]/75 border border-white/[0.08]">
+                <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/15 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="code-2" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[0.9rem] font-semibold text-[#FFF8ED]" data-i18n="about_cap_1">Software Development</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-[16px] bg-[#29211C]/75 border border-white/[0.08]">
+                <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/15 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="smartphone" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[0.9rem] font-semibold text-[#FFF8ED]" data-i18n="about_cap_2">Mobile Applications</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-[16px] bg-[#29211C]/75 border border-white/[0.08]">
+                <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/15 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="database" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[0.9rem] font-semibold text-[#FFF8ED]" data-i18n="about_cap_3">ERP &amp; SaaS</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-[16px] bg-[#29211C]/75 border border-white/[0.08]">
+                <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/15 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="zap" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[0.9rem] font-semibold text-[#FFF8ED]" data-i18n="about_cap_4">Business Automation</span>
+              </div>
+              <div class="flex items-center gap-3 p-3.5 rounded-[16px] bg-[#29211C]/75 border border-white/[0.08] sm:col-span-2">
+                <div class="w-9 h-9 rounded-[12px] bg-[#F97316]/15 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="layout-template" class="w-4 h-4"></i>
+                </div>
+                <span class="text-[0.9rem] font-semibold text-[#FFF8ED]" data-i18n="about_cap_5">Custom Web Solutions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Verified Snapshot Stats (Strictly factual, zero invented metrics) -->
+          <div class="lg:col-span-6 reveal reveal-delay-1">
+            <div class="glass-card p-6 sm:p-8 rounded-[24px]">
+              <div class="flex items-center justify-between gap-2 pb-5 mb-6 border-b border-white/[0.08]">
+                <div>
+                  <h3 class="text-[1.08rem] font-bold text-[#FFF8ED]" data-i18n="stats_heading">Verified Snapshot</h3>
+                  <p class="text-[0.8rem] text-[#A8998B]" data-i18n="stats_subheading">Factual overview of our current product portfolio</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[0.7rem] font-semibold bg-[#F97316]/12 text-[#FDBA74] border border-[#F97316]/25">
+                  <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
+                  <span data-i18n="stats_verified_tag">Verified</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4 sm:gap-5">
+                <div class="rounded-[18px] bg-[#171310]/80 border border-white/[0.08] p-5 hover:border-[#F97316]/40 transition-colors">
+                  <p class="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-warm-gradient leading-none mb-2">4</p>
+                  <p class="text-[0.9rem] font-bold text-[#FFF8ED] mb-1" data-i18n="stat1_label">Flagship Products</p>
+                  <p class="text-[0.76rem] text-[#A8998B] leading-snug" data-i18n="stat1_note">Vargani, Salon Adda, Vika Restaurant &amp; ERP</p>
+                </div>
+
+                <div class="rounded-[18px] bg-[#171310]/80 border border-white/[0.08] p-5 hover:border-[#F97316]/40 transition-colors">
+                  <p class="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-warm-gradient leading-none mb-2">4</p>
+                  <p class="text-[0.9rem] font-bold text-[#FFF8ED] mb-1" data-i18n="stat2_label">Core Services</p>
+                  <p class="text-[0.76rem] text-[#A8998B] leading-snug" data-i18n="stat2_note">Mobile, Web, ERP/Billing &amp; Automation</p>
+                </div>
+
+                <div class="rounded-[18px] bg-[#171310]/80 border border-white/[0.08] p-5 hover:border-[#F97316]/40 transition-colors">
+                  <p class="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-warm-gradient leading-none mb-2">2</p>
+                  <p class="text-[0.9rem] font-bold text-[#FFF8ED] mb-1" data-i18n="stat3_label">Languages Supported</p>
+                  <p class="text-[0.76rem] text-[#A8998B] leading-snug" data-i18n="stat3_note">English &amp; मराठी native experiences</p>
+                </div>
+
+                <div class="rounded-[18px] bg-[#171310]/80 border border-white/[0.08] p-5 hover:border-[#F97316]/40 transition-colors">
+                  <p class="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-warm-gradient leading-none mb-2">12</p>
+                  <p class="text-[0.9rem] font-bold text-[#FFF8ED] mb-1" data-i18n="stat4_label">Core Technologies</p>
+                  <p class="text-[0.76rem] text-[#A8998B] leading-snug" data-i18n="stat4_note">Modern mobile, cloud, web &amp; API stack</p>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3 text-[0.82rem] text-[#C9B9A8]">
+                <span class="inline-flex items-center gap-2">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-[#F97316]"></i>
+                  <span data-i18n="location_text">Kurkheda, Maharashtra, India</span>
+                </span>
+                <a href="https://vikkaitsolution.in" target="_blank" rel="noopener noreferrer" class="text-[#FDBA74] hover:text-[#FFF8ED] font-semibold inline-flex items-center gap-1 transition-colors">
+                  <span>vikkaitsolution.in</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider max-w-[1320px] mx-auto"></div>
+
+    <!-- =====================================================================
+         TECHNOLOGY STACK SECTION (12 Clean Technology Pills)
+         ===================================================================== -->
+    <section id="tech-stack" class="py-20 sm:py-24 bg-[#211A16]/45 relative overflow-x-clip">
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-[680px] mx-auto mb-12 reveal">
+          <div class="eyebrow-pill mb-4 mx-auto">
+            <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+            <span data-i18n="tech_eyebrow">Technology Stack</span>
+          </div>
+          <h2 class="section-title text-[#FFF8ED] mb-4" data-i18n-html="tech_title">
+            Built with <span class="text-warm-gradient">Modern, Proven Tools</span>
+          </h2>
+          <p class="body-lead text-[#C9B9A8]" data-i18n="tech_subtitle">
+            Reliable frameworks, cloud databases, and payment APIs chosen for speed, maintainability, and scale.
+          </p>
+        </div>
+
+        <!-- 12 Technology Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-3.5 sm:gap-4 max-w-[980px] mx-auto reveal">
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="smartphone" class="w-4 h-4 text-[#F97316]"></i> Flutter
+          </span>
+          <span class="tech-pill-cream inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-bold">
+            <i data-lucide="code" class="w-4 h-4 text-[#EA580C]"></i> Dart
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="git-branch" class="w-4 h-4 text-[#F97316]"></i> Riverpod
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="flame" class="w-4 h-4 text-[#F97316]"></i> Firebase
+          </span>
+          <span class="tech-pill-cream inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-bold">
+            <i data-lucide="database" class="w-4 h-4 text-[#EA580C]"></i> Supabase
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="palette" class="w-4 h-4 text-[#F97316]"></i> Tailwind CSS
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="braces" class="w-4 h-4 text-[#F97316]"></i> JavaScript
+          </span>
+          <span class="tech-pill-cream inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-bold">
+            <i data-lucide="triangle" class="w-4 h-4 text-[#EA580C]"></i> Next.js
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="credit-card" class="w-4 h-4 text-[#F97316]"></i> Razorpay
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="webhook" class="w-4 h-4 text-[#F97316]"></i> REST APIs
+          </span>
+          <span class="tech-pill-cream inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-bold">
+            <i data-lucide="server" class="w-4 h-4 text-[#EA580C]"></i> PostgreSQL
+          </span>
+          <span class="tech-pill-dark inline-flex items-center gap-2.5 px-5 py-3 rounded-[16px] text-[0.94rem] font-semibold">
+            <i data-lucide="git-merge" class="w-4 h-4 text-[#F97316]"></i> Git &amp; GitHub
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider max-w-[1320px] mx-auto"></div>
+
+    <!-- =====================================================================
+         CONTACT & QUOTE FORM (Validated -> Pre-filled WhatsApp Message)
+         ===================================================================== -->
+    <section id="contact" class="py-20 sm:py-24 lg:py-28 relative overflow-x-clip">
+      <div class="orange-orb absolute bottom-0 right-[-8%] w-[520px] h-[520px] opacity-50" aria-hidden="true"></div>
+
+      <div class="relative max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div class="eyebrow-pill">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              <span data-i18n="contact_eyebrow">Start Your Project</span>
+            </div>
+
+            <h2 class="section-title text-[#FFF8ED]" data-i18n-html="contact_title">
+              Let's Build Something <span class="text-warm-gradient">Impactful Together.</span>
+            </h2>
+
+            <p class="body-lead text-[#C9B9A8]" data-i18n="contact_subtitle">
+              Share your requirements below. Submitting prepares a structured inquiry draft that opens directly in WhatsApp so you can review and send it to our team.
+            </p>
+
+            <!-- Contact Info Cards -->
+            <div class="space-y-3.5 pt-2">
+              <a href="https://wa.me/918007729053" target="_blank" rel="noopener noreferrer" class="glass-card glass-card-hover p-4 sm:p-5 flex items-center gap-4 group">
+                <div class="w-11 h-11 rounded-[14px] bg-[#F97316]/15 border border-[#F97316]/30 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="phone-call" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-[0.76rem] font-semibold uppercase tracking-wider text-[#A8998B]" data-i18n="contact_wa_label">WhatsApp &amp; Phone</p>
+                  <p class="text-[1rem] font-bold text-[#FFF8ED] group-hover:text-[#FDBA74] transition-colors">+91 8007729053</p>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#A8998B] ml-auto shrink-0 group-hover:text-[#F97316]"></i>
+              </a>
+
+              <a href="https://vikkaitsolution.in" target="_blank" rel="noopener noreferrer" class="glass-card glass-card-hover p-4 sm:p-5 flex items-center gap-4 group">
+                <div class="w-11 h-11 rounded-[14px] bg-[#F97316]/15 border border-[#F97316]/30 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="globe" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-[0.76rem] font-semibold uppercase tracking-wider text-[#A8998B]" data-i18n="contact_web_label">Website</p>
+                  <p class="text-[1rem] font-bold text-[#FFF8ED] group-hover:text-[#FDBA74] transition-colors truncate">https://vikkaitsolution.in</p>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#A8998B] ml-auto shrink-0 group-hover:text-[#F97316]"></i>
+              </a>
+
+              <div class="glass-card p-4 sm:p-5 flex items-center gap-4">
+                <div class="w-11 h-11 rounded-[14px] bg-[#F97316]/15 border border-[#F97316]/30 text-[#F97316] flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-[0.76rem] font-semibold uppercase tracking-wider text-[#A8998B]" data-i18n="contact_loc_label">Location</p>
+                  <p class="text-[0.98rem] font-bold text-[#FFF8ED]" data-i18n="location_text">Kurkheda, Maharashtra, India</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Transparent WhatsApp Dispatch Note -->
+            <div class="flex items-start gap-3 p-4 rounded-[16px] bg-[#F97316]/[0.07] border border-[#F97316]/20 text-[0.83rem] text-[#C9B9A8] leading-relaxed">
+              <i data-lucide="info" class="w-4 h-4 text-[#FDBA74] shrink-0 mt-0.5"></i>
+              <span data-i18n="contact_note">Your inquiry is sent only after you press the Send button inside WhatsApp. No data is stored on a remote server.</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Quote Form -->
+          <div class="lg:col-span-7 reveal reveal-delay-1">
+            <form id="quoteForm" novalidate class="glass-card p-6 sm:p-8 lg:p-9 rounded-[24px] space-y-5">
+              <div class="pb-2 border-b border-white/[0.08]">
+                <h3 class="text-[1.28rem] font-bold text-[#FFF8ED]" data-i18n="form_heading">Request a Project Quote</h3>
+                <p class="text-[0.86rem] text-[#A8998B] mt-1" data-i18n="form_subheading">Fill out the details to generate your WhatsApp project brief.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Full Name -->
+                <div>
+                  <label for="fullName" class="block text-[0.86rem] font-semibold text-[#FFF8ED] mb-2">
+                    <span data-i18n="form_name_label">Full Name</span> <span class="text-[#F97316]">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    autocomplete="name"
+                    required
+                    class="form-input"
+                    data-i18n-placeholder="form_name_placeholder"
+                    placeholder="Enter your full name"
+                    aria-describedby="fullNameError"
+                  />
+                  <p id="fullNameError" class="hidden mt-1.5 text-[0.78rem] text-[#FDBA74] font-medium" role="alert"></p>
+                </div>
+
+                <!-- Phone / WhatsApp Number -->
+                <div>
+                  <label for="phone" class="block text-[0.86rem] font-semibold text-[#FFF8ED] mb-2">
+                    <span data-i18n="form_phone_label">Phone / WhatsApp Number</span> <span class="text-[#F97316]">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    required
+                    class="form-input"
+                    data-i18n-placeholder="form_phone_placeholder"
+                    placeholder="+91 98XXXXXXXX"
+                    aria-describedby="phoneError"
+                  />
+                  <p id="phoneError" class="hidden mt-1.5 text-[0.78rem] text-[#FDBA74] font-medium" role="alert"></p>
+                </div>
+              </div>
+
+              <!-- Business / App Type Dropdown -->
+              <div>
+                <label for="businessType" class="block text-[0.86rem] font-semibold text-[#FFF8ED] mb-2">
+                  <span data-i18n="form_type_label">Business / App Type</span> <span class="text-[#F97316]">*</span>
+                </label>
+                <select
+                  id="businessType"
+                  name="businessType"
+                  required
+                  class="form-input"
+                  aria-describedby="businessTypeError"
+                >
+                  <option value="" disabled selected data-i18n="opt_default">Select a service or product type</option>
+                  <option value="Mobile App Development" data-i18n="opt_mobile">Mobile App Development</option>
+                  <option value="Website Development" data-i18n="opt_web">Website Development</option>
+                  <option value="ERP Software" data-i18n="opt_erp">ERP Software</option>
+                  <option value="Billing Software" data-i18n="opt_billing">Billing Software</option>
+                  <option value="Restaurant Management" data-i18n="opt_restaurant">Restaurant Management</option>
+                  <option value="Salon Management" data-i18n="opt_salon">Salon Management</option>
+                  <option value="Custom Software" data-i18n="opt_custom">Custom Software</option>
+                  <option value="Other" data-i18n="opt_other">Other</option>
+                </select>
+                <p id="businessTypeError" class="hidden mt-1.5 text-[0.78rem] text-[#FDBA74] font-medium" role="alert"></p>
+              </div>
+
+              <!-- Project Details -->
+              <div>
+                <label for="projectDetails" class="block text-[0.86rem] font-semibold text-[#FFF8ED] mb-2">
+                  <span data-i18n="form_details_label">Project Details</span> <span class="text-[#F97316]">*</span>
+                </label>
+                <textarea
+                  id="projectDetails"
+                  name="projectDetails"
+                  rows="4"
+                  required
+                  class="form-input resize-y min-h-[120px]"
+                  data-i18n-placeholder="form_details_placeholder"
+                  placeholder="Tell us about your business goals, key features, or preferred timeline..."
+                  aria-describedby="projectDetailsError"
+                ></textarea>
+                <p id="projectDetailsError" class="hidden mt-1.5 text-[0.78rem] text-[#FDBA74] font-medium" role="alert"></p>
+              </div>
+
+              <!-- Submit Action -->
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <button type="submit" class="btn-primary w-full sm:w-auto !px-7 !min-h-[50px]">
+                  <i data-lucide="message-square" class="w-4 h-4"></i>
+                  <span data-i18n="form_submit">Continue on WhatsApp</span>
+                </button>
+                <span class="text-[0.78rem] text-[#A8998B]" data-i18n="form_helper">
+                  Opens WhatsApp with a pre-filled draft
+                </span>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER (Dark Premium with Orange Accents & Social Placeholders)
+       ===================================================================== -->
+  <footer class="relative z-10 bg-[#120E0C] border-t border-white/[0.08]">
+    <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-[#F97316]/60 to-transparent" aria-hidden="true"></div>
+
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#home" class="inline-flex items-center gap-3" aria-label="VIKKA IT Home">
+            <div class="w-10 h-10 rounded-[14px] bg-gradient-to-br from-[#33271F] to-[#211A16] border border-[#F97316]/35 flex items-center justify-center">
+              <svg width="22" height="22" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 8L14.5 28H21.5L30 8H23.6L18 21.8L12.4 8H6Z" fill="url(#vikkaGradFooter)"/>
+                <circle cx="18" cy="9.5" r="2.6" fill="#FFF8ED"/>
+                <defs>
+                  <linearGradient id="vikkaGradFooter" x1="6" y1="8" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#FDBA74"/>
+                    <stop offset="0.5" stop-color="#F97316"/>
+                    <stop offset="1" stop-color="#EA580C"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div>
+              <span class="block text-[1.06rem] font-extrabold text-[#FFF8ED] leading-tight">
+                VIKKA <span class="text-[#F97316]">IT</span>
+              </span>
+              <span class="block text-[0.65rem] font-semibold tracking-[0.14em] uppercase text-[#A8998B]" data-i18n="brand_sub">
+                Solution Kurkheda
+              </span>
+            </div>
+          </a>
+          <p class="text-[0.88rem] text-[#A8998B] leading-relaxed max-w-[330px]" data-i18n="footer_about">
+            Building practical mobile applications, intelligent ERP &amp; billing systems, modern websites, and smart automation solutions for growing businesses.
+          </p>
+
+          <!-- Social Media Placeholders (Graceful toast notice, no broken links) -->
+          <div class="flex items-center gap-2.5 pt-1">
+            <button type="button" class="social-placeholder w-10 h-10 rounded-[12px] bg-[#211A16] border border-white/[0.09] text-[#C9B9A8] hover:text-[#FDBA74] hover:border-[#F97316]/50 flex items-center justify-center transition-colors" data-network="Instagram" aria-label="Instagram profile (coming soon)">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </button>
+            <button type="button" class="social-placeholder w-10 h-10 rounded-[12px] bg-[#211A16] border border-white/[0.09] text-[#C9B9A8] hover:text-[#FDBA74] hover:border-[#F97316]/50 flex items-center justify-center transition-colors" data-network="Facebook" aria-label="Facebook profile (coming soon)">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </button>
+            <button type="button" class="social-placeholder w-10 h-10 rounded-[12px] bg-[#211A16] border border-white/[0.09] text-[#C9B9A8] hover:text-[#FDBA74] hover:border-[#F97316]/50 flex items-center justify-center transition-colors" data-network="LinkedIn" aria-label="LinkedIn profile (coming soon)">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2">
+          <h4 class="text-[0.88rem] font-bold uppercase tracking-wider text-[#FFF8ED] mb-4" data-i18n="footer_quick_links">Quick Links</h4>
+          <ul class="space-y-2.5 text-[0.88rem] text-[#A8998B]">
+            <li><a href="#home" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_home">Home</a></li>
+            <li><a href="#products" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_products">Products</a></li>
+            <li><a href="#services" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_services">Services</a></li>
+            <li><a href="#tech-stack" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_tech">Tech Stack</a></li>
+            <li><a href="#about" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#contact" class="hover:text-[#FDBA74] transition-colors" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div class="lg:col-span-3">
+          <h4 class="text-[0.88rem] font-bold uppercase tracking-wider text-[#FFF8ED] mb-4" data-i18n="footer_products">Products</h4>
+          <ul class="space-y-2.5 text-[0.88rem] text-[#A8998B]">
+            <li><a href="https://varganimanager.in" target="_blank" rel="noopener noreferrer" class="hover:text-[#FDBA74] transition-colors inline-flex items-center gap-1.5"><span data-i18n="prod1_title">Vargani Manager</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a></li>
+            <li><a href="#products" class="hover:text-[#FDBA74] transition-colors" data-i18n="prod2_title">Salon Adda</a></li>
+            <li><a href="#products" class="hover:text-[#FDBA74] transition-colors" data-i18n="prod3_title">Vika Restaurant</a></li>
+            <li><a href="#products" class="hover:text-[#FDBA74] transition-colors" data-i18n="prod4_title">Vikka Mobile ERP &amp; Retail Billing</a></li>
+          </ul>
+        </div>
+
+        <!-- Services & Contact -->
+        <div class="lg:col-span-3 space-y-5">
+          <div>
+            <h4 class="text-[0.88rem] font-bold uppercase tracking-wider text-[#FFF8ED] mb-3" data-i18n="footer_contact">Contact Information</h4>
+            <ul class="space-y-2.5 text-[0.88rem] text-[#A8998B]">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="message-circle" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <a href="https://wa.me/918007729053" target="_blank" rel="noopener noreferrer" class="hover:text-[#FDBA74] transition-colors">+91 8007729053</a>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="globe" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <a href="https://vikkaitsolution.in" target="_blank" rel="noopener noreferrer" class="hover:text-[#FDBA74] transition-colors break-all">https://vikkaitsolution.in</a>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="map-pin" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i>
+                <span data-i18n="location_text">Kurkheda, Maharashtra, India</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-[0.8rem] font-bold uppercase tracking-wider text-[#C9B9A8] mb-2" data-i18n="footer_services">Services</h4>
+            <p class="text-[0.8rem] text-[#A8998B] leading-relaxed" data-i18n="footer_services_list">
+              Flutter Apps · Web Development · ERP &amp; Billing · UPI &amp; Automation
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[0.82rem] text-[#A8998B]">
+        <p data-i18n="footer_copyright">© 2026 VIKKA IT SOLUTION KURKHEDA. All Rights Reserved.</p>
+        <p class="text-[0.78rem]" data-i18n="footer_tagline">Crafted with precision in Kurkheda, Maharashtra.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PRODUCT DETAILS MODAL (Interactive Details + Pre-filled WhatsApp)
+       ===================================================================== -->
+  <div id="productModal" class="modal-backdrop fixed inset-0 z-[70] flex items-center justify-center p-4 bg-[#0C0907]/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle" aria-hidden="true">
+    <div class="modal-panel relative w-full max-w-[580px] max-h-[90vh] overflow-y-auto rounded-[24px] bg-gradient-to-br from-[#29211C] via-[#211A16] to-[#171310] border border-[#F97316]/35 p-6 sm:p-8 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.95)]">
+      <button id="closeModalBtn" type="button" class="absolute top-4 right-4 w-10 h-10 rounded-[12px] bg-[#171310]/80 border border-white/10 text-[#C9B9A8] hover:text-[#FFF8ED] hover:border-[#F97316]/50 flex items-center justify-center transition-colors" aria-label="Close product details">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4 pr-10">
+        <div id="modalProductIcon" class="w-12 h-12 rounded-[16px] bg-[#F97316]/18 border border-[#F97316]/35 text-[#FDBA74] flex items-center justify-center shrink-0"></div>
+        <div>
+          <span id="modalProductBadge" class="inline-block text-[0.7rem] font-bold px-2.5 py-0.5 rounded-full bg-[#F97316]/15 text-[#FDBA74] border border-[#F97316]/30 mb-1"></span>
+          <h3 id="modalProductTitle" class="text-[1.35rem] font-extrabold text-[#FFF8ED] leading-tight"></h3>
+        </div>
+      </div>
+
+      <p id="modalProductDesc" class="text-[0.95rem] text-[#C9B9A8] leading-relaxed mb-5"></p>
+
+      <div class="rounded-[18px] bg-[#171310]/75 border border-white/[0.08] p-4 sm:p-5 mb-6">
+        <h4 class="text-[0.82rem] font-bold uppercase tracking-wider text-[#FDBA74] mb-3" data-i18n="modal_features_heading">Key Capabilities</h4>
+        <ul id="modalProductFeatures" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[0.88rem] text-[#FFF8ED]"></ul>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a id="modalWhatsappBtn" href="https://wa.me/918007729053" target="_blank" rel="noopener noreferrer" class="btn-primary flex-1">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="modal_cta_whatsapp">Inquire on WhatsApp</span>
+        </a>
+        <a id="modalWebsiteBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary hidden">
+          <i data-lucide="external-link" class="w-4 h-4 text-[#FDBA74]"></i>
+          <span data-i18n="modal_cta_visit">Visit Website</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION (Orange Theme — Bilingual)
+       ===================================================================== -->
+  <div id="toast" class="toast fixed bottom-24 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-24 z-[80] max-w-[420px] rounded-[18px] bg-[#29211C]/98 backdrop-blur-xl border border-[#F97316]/55 p-4 shadow-[0_24px_60px_-15px_rgba(0,0,0,0.9),0_0_30px_-10px_rgba(249,115,22,0.45)]" role="status" aria-live="polite">
+    <div class="flex items-start gap-3">
+      <div class="w-9 h-9 rounded-[12px] bg-gradient-to-br from-[#FDBA74] to-[#F97316] text-[#171310] flex items-center justify-center shrink-0 mt-0.5">
+        <i data-lucide="check-circle" class="w-5 h-5"></i>
+      </div>
+      <div class="flex-1 min-w-0">
+        <p id="toastTitle" class="text-[0.9rem] font-bold text-[#FFF8ED] leading-snug"></p>
+        <p id="toastMessage" class="text-[0.8rem] text-[#C9B9A8] leading-relaxed mt-1"></p>
+        <a id="toastFallbackLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1 mt-2 text-[0.78rem] font-bold text-[#FDBA74] hover:text-[#FFF8ED] underline underline-offset-4">
+          <span data-i18n="toast_open_link">Open WhatsApp manually</span>
+          <i data-lucide="external-link" class="w-3 h-3"></i>
+        </a>
+      </div>
+      <button id="toastCloseBtn" type="button" class="text-[#A8998B] hover:text-[#FFF8ED] p-1" aria-label="Dismiss notification">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       FLOATING WHATSAPP BUTTON (Bottom-Right, Recognizable Green Icon)
+       ===================================================================== -->
+  <a
+    href="https://wa.me/918007729053"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-fab fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 group flex items-center gap-2.5 h-14 px-4 rounded-full"
+    aria-label="Chat with VIKKA IT on WhatsApp at +91 8007729053"
+  >
+    <span class="flex items-center justify-center w-8 h-8 rounded-full bg-[#25D366]/18 text-[#25D366]">
+      <!-- Recognizable WhatsApp SVG Icon -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </span>
+    <span class="hidden sm:inline text-[0.86rem] font-bold text-[#FFF8ED] pr-1 group-hover:text-[#FDBA74] transition-colors" data-i18n="fab_label">
+      WhatsApp
+    </span>
+  </a>
+
+  <!-- =====================================================================
+       VANILLA JAVASCRIPT — BILINGUAL ENGINE, MODAL, FORM & INTERACTIONS
+       ===================================================================== -->
+  <script>
+    (() => {
+      'use strict';
+
+      const WHATSAPP_NUMBER = '918007729053';
+      const STORAGE_KEY = 'vikka_it_lang';
+
+      /* -------------------------------------------------------------------
+         1. Complete Structured Translation Dictionary (EN & मराठी)
+         ------------------------------------------------------------------- */
+      const translations = {
+        en: {
+          page_title: 'VIKKA IT SOLUTION KURKHEDA | Mobile Apps, ERP Systems & Web Development',
+          page_meta_desc: 'VIKKA IT SOLUTION KURKHEDA builds custom Flutter mobile apps, bilingual retail ERP & billing software, restaurant & salon management platforms, modern websites and smart business automation solutions.',
+          skip_link: 'Skip to main content',
+          brand_sub: 'Solution Kurkheda',
+
+          // Navigation
+          nav_home: 'Home',
+          nav_products: 'Products',
+          nav_services: 'Services',
+          nav_tech: 'Tech Stack',
+          nav_about: 'About Us',
+          nav_contact: 'Contact',
+          nav_cta: 'Get a Quote',
+
+          // Hero
+          hero_badge: 'Kurkheda, Maharashtra · Software Agency',
+          hero_headline: 'Building <span class="text-orange-gradient">Digital Experiences</span> That <span class="text-warm-gradient">Grow Your Business.</span>',
+          hero_subtitle: 'We transform business ideas into powerful mobile applications, intelligent ERP systems, modern websites and smart automation solutions.',
+          hero_cta_products: 'Explore Products',
+          hero_cta_start: 'Start Your Project',
+          hero_cta_whatsapp: 'Chat on WhatsApp',
+          hero_trust_1: 'Flutter Android & iOS',
+          hero_trust_2: 'English & मराठी Ready',
+          hero_trust_3: 'UPI, Razorpay & WhatsApp',
+
+          // Hero Mockup
+          mock_header: 'VIKKA Product Suite',
+          mock_badge: 'UI Preview',
+          mock_status_live: 'Live',
+          mock_status_app: 'App',
+          mock_status_kot: 'KOT',
+          mock_status_erp: 'ERP',
+          mock_p1_sub: 'UPI QR & PDF Receipts',
+          mock_p2_sub: 'Queue & Bookings',
+          mock_p3_sub: 'Digital Menu & Tables',
+          mock_p4_short: 'Vikka Mobile ERP',
+          mock_p4_sub: 'Billing & Thermal Print',
+          mock_workflow_title: 'Integrated Delivery Workflow',
+          mock_step_1: 'UI/UX & Architecture',
+          mock_step_2: 'App & API Build',
+          mock_step_3: 'Launch & Support',
+          float_bilingual_title: 'EN & मराठी Ready',
+          float_bilingual_sub: 'Seamless regional UX',
+          float_pay_title: 'UPI & Razorpay',
+          float_pay_sub: 'Instant payment flows',
+
+          // Products Section
+          products_eyebrow: 'Flagship Products',
+          products_title: 'Purpose-Built Apps for <span class="text-warm-gradient">Real Businesses</span>',
+          products_subtitle: 'Explore our four ready-to-deploy digital products engineered for community organizations, salons, restaurants, and retail stores.',
+          btn_product_details: 'Product Details',
+          modal_features_heading: 'Key Capabilities',
+          modal_cta_whatsapp: 'Inquire on WhatsApp',
+          modal_cta_visit: 'Visit Website',
+
+          // Product 1
+          prod1_badge: 'Smart Management',
+          prod1_title: 'Vargani Manager',
+          prod1_desc: 'Festival contribution and expense management application built for transparent mandal operations.',
+          prod1_f1: 'Multi-user Mandal Management',
+          prod1_f2: 'Contribution Collection',
+          prod1_f3: 'Expense Tracking',
+          prod1_f4: 'PDF Receipts',
+          prod1_f5: 'UPI QR Payments',
+          prod1_f6: 'WhatsApp Sharing',
+          prod1_f7: 'Financial Reports',
+
+          // Product 2
+          prod2_badge: 'Business Automation',
+          prod2_title: 'Salon Adda',
+          prod2_desc: 'Salon queue management and appointment booking application designed to eliminate waiting bottlenecks.',
+          prod2_f1: 'Online Appointment Booking',
+          prod2_f2: 'Customer Management',
+          prod2_f3: 'Queue Management',
+          prod2_f4: 'Service Management',
+          prod2_f5: 'Razorpay Integration',
+          prod2_f6: 'Business Dashboard',
+
+          // Product 3
+          prod3_badge: 'Restaurant Management',
+          prod3_title: 'Vika Restaurant',
+          prod3_desc: 'Complete restaurant management and customer ordering system from table menu to kitchen and billing.',
+          prod3_f1: 'Kitchen Order Ticket (KOT)',
+          prod3_f2: 'Digital Menu',
+          prod3_f3: 'Customer Ordering',
+          prod3_f4: 'Table Management',
+          prod3_f5: 'Order Tracking',
+          prod3_f6: 'Billing & Reports',
+
+          // Product 4
+          prod4_badge: 'Flagship ERP',
+          prod4_title: 'Vikka Mobile ERP & Retail Billing',
+          prod4_desc: 'Bilingual retail billing and inventory application engineered for fast everyday shop management.',
+          prod4_f1: 'Marathi & English Interface',
+          prod4_f2: 'Retail Billing',
+          prod4_f3: 'Inventory Management',
+          prod4_f4: 'Barcode Scanning',
+          prod4_f5: 'Bluetooth Thermal Printing',
+          prod4_f6: 'Sales & Purchase Reports',
+          prod4_f7: 'Customer Ledger',
+
+          // Services
+          services_eyebrow: 'What We Build',
+          services_title: 'End-to-End <span class="text-warm-gradient">Digital Engineering</span>',
+          services_subtitle: 'From mobile interfaces and responsive web platforms to payment automation and custom ERP systems built for reliability.',
+          srv1_title: 'Custom Mobile App Development',
+          srv1_desc: 'Android & iOS applications crafted using Flutter with fluid performance, clean architecture, offline readiness, and native device integrations.',
+          srv2_title: 'Web Development',
+          srv2_desc: 'Fast, responsive business websites, agency portfolios, landing pages, and full-featured web applications engineered for clarity and SEO.',
+          srv3_title: 'ERP & Billing Software',
+          srv3_desc: 'Custom billing, inventory management, customer ledgers, barcode scanning, thermal printing, and complete business management systems.',
+          srv4_title: 'Payment & Automation Integration',
+          srv4_desc: 'Seamless integration with UPI QR payments, Razorpay gateways, automated WhatsApp notifications, and custom REST APIs to streamline workflows.',
+
+          // About
+          about_eyebrow: 'About VIKKA IT',
+          about_title: 'Technology That <span class="text-warm-gradient">Simplifies Business.</span>',
+          about_desc: 'VIKKA IT SOLUTION KURKHEDA builds practical digital products that help businesses work smarter, manage operations efficiently and grow with technology.',
+          about_cap_1: 'Software Development',
+          about_cap_2: 'Mobile Applications',
+          about_cap_3: 'ERP & SaaS',
+          about_cap_4: 'Business Automation',
+          about_cap_5: 'Custom Web Solutions',
+
+          stats_heading: 'Verified Snapshot',
+          stats_subheading: 'Factual overview of our current product portfolio',
+          stats_verified_tag: 'Verified',
+          stat1_label: 'Flagship Products',
+          stat1_note: 'Vargani, Salon Adda, Vika Restaurant & ERP',
+          stat2_label: 'Core Services',
+          stat2_note: 'Mobile, Web, ERP/Billing & Automation',
+          stat3_label: 'Languages Supported',
+          stat3_note: 'English & मराठी native experiences',
+          stat4_label: 'Core Technologies',
+          stat4_note: 'Modern mobile, cloud, web & API stack',
+          location_text: 'Kurkheda, Maharashtra, India',
+
+          // Tech Stack
+          tech_eyebrow: 'Technology Stack',
+          tech_title: 'Built with <span class="text-warm-gradient">Modern, Proven Tools</span>',
+          tech_subtitle: 'Reliable frameworks, cloud databases, and payment APIs chosen for speed, maintainability, and scale.',
+
+          // Contact & Form
+          contact_eyebrow: 'Start Your Project',
+          contact_title: "Let's Build Something <span class=\"text-warm-gradient\">Impactful Together.</span>",
+          contact_subtitle: 'Share your requirements below. Submitting prepares a structured inquiry draft that opens directly in WhatsApp so you can review and send it to our team.',
+          contact_wa_label: 'WhatsApp & Phone',
+          contact_web_label: 'Website',
+          contact_loc_label: 'Location',
+          contact_note: 'Your inquiry is sent only after you press the Send button inside WhatsApp. No data is stored on a remote server.',
+          form_heading: 'Request a Project Quote',
+          form_subheading: 'Fill out the details to generate your WhatsApp project brief.',
+          form_name_label: 'Full Name',
+          form_name_placeholder: 'Enter your full name',
+          form_phone_label: 'Phone / WhatsApp Number',
+          form_phone_placeholder: '+91 98XXXXXXXX',
+          form_type_label: 'Business / App Type',
+          opt_default: 'Select a service or product type',
+          opt_mobile: 'Mobile App Development',
+          opt_web: 'Website Development',
+          opt_erp: 'ERP Software',
+          opt_billing: 'Billing Software',
+          opt_restaurant: 'Restaurant Management',
+          opt_salon: 'Salon Management',
+          opt_custom: 'Custom Software',
+          opt_other: 'Other',
+          form_details_label: 'Project Details',
+          form_details_placeholder: 'Tell us about your business goals, key features, or preferred timeline...',
+          form_submit: 'Continue on WhatsApp',
+          form_helper: 'Opens WhatsApp with a pre-filled draft',
+
+          // Validation & Toast Messages
+          err_name_required: 'Please enter your full name (at least 2 characters).',
+          err_phone_invalid: 'Please enter a valid 10-digit Indian mobile number (starting with 6–9).',
+          err_type_required: 'Please select a business or application type.',
+          err_details_required: 'Please briefly describe your project requirements (at least 10 characters).',
+          toast_title: 'WhatsApp Draft Ready',
+          toast_message: 'Your pre-filled inquiry has opened in WhatsApp. Please review it and tap Send in WhatsApp to complete your message.',
+          toast_open_link: 'Open WhatsApp manually',
+          social_soon_title: 'Coming Soon',
+          social_soon_msg: 'Our official {network} page is being set up. Meanwhile, connect with us directly on WhatsApp!',
+
+          // Footer & FAB
+          footer_about: 'Building practical mobile applications, intelligent ERP & billing systems, modern websites, and smart automation solutions for growing businesses.',
+          footer_quick_links: 'Quick Links',
+          footer_products: 'Products',
+          footer_services: 'Services',
+          footer_services_list: 'Flutter Apps · Web Development · ERP & Billing · UPI & Automation',
+          footer_contact: 'Contact Information',
+          footer_copyright: '© 2026 VIKKA IT SOLUTION KURKHEDA. All Rights Reserved.',
+          footer_tagline: 'Crafted with precision in Kurkheda, Maharashtra.',
+          fab_label: 'WhatsApp',
+        },
+
+        mr: {
+          page_title: 'VIKKA IT SOLUTION KURKHEDA | मोबाईल अ‍ॅप्स, ERP सिस्टीम आणि वेब डेव्हलपमेंट',
+          page_meta_desc: 'VIKKA IT SOLUTION KURKHEDA व्यावसायिकांसाठी Flutter मोबाईल अ‍ॅप्स, द्विभाषिक रिटेल ERP व बिलिंग सॉफ्टवेअर, रेस्टॉरंट व सलून व्यवस्थापन, आधुनिक वेबसाइट्स आणि स्मार्ट ऑटोमेशन सोल्यूशन्स तयार करते.',
+          skip_link: 'मुख्य मजकुराकडे जा',
+          brand_sub: 'सोल्यूशन कुरखेडा',
+
+          // Navigation
+          nav_home: 'मुख्यपृष्ठ',
+          nav_products: 'उत्पादने',
+          nav_services: 'सेवा',
+          nav_tech: 'तंत्रज्ञान',
+          nav_about: 'आमच्याबद्दल',
+          nav_contact: 'संपर्क',
+          nav_cta: 'कोटेशन मिळवा',
+
+          // Hero
+          hero_badge: 'कुरखेडा, महाराष्ट्र · सॉफ्टवेअर एजन्सी',
+          hero_headline: 'तुमच्या व्यवसायाची प्रगती करणारे <span class="text-orange-gradient">डिजिटल अनुभव</span> आम्ही <span class="text-warm-gradient">तयार करतो.</span>',
+          hero_subtitle: 'आम्ही व्यावसायिक कल्पनांचे रूपांतर शक्तिशाली मोबाईल अ‍ॅप्स, स्मार्ट ERP सिस्टीम, आधुनिक वेबसाइट्स आणि ऑटोमेशन सोल्यूशन्समध्ये करतो.',
+          hero_cta_products: 'उत्पादने पहा',
+          hero_cta_start: 'प्रोजेक्ट सुरू करा',
+          hero_cta_whatsapp: 'WhatsApp वर चॅट करा',
+          hero_trust_1: 'Flutter Android व iOS',
+          hero_trust_2: 'इंग्रजी आणि मराठी सपोर्ट',
+          hero_trust_3: 'UPI, Razorpay व WhatsApp',
+
+          // Hero Mockup
+          mock_header: 'VIKKA प्रॉडक्ट सूट',
+          mock_badge: 'UI प्रीव्ह्यू',
+          mock_status_live: 'लाईव्ह',
+          mock_status_app: 'अ‍ॅप',
+          mock_status_kot: 'KOT',
+          mock_status_erp: 'ERP',
+          mock_p1_sub: 'UPI QR व PDF पावत्या',
+          mock_p2_sub: 'रांग व अपॉइंटमेंट्स',
+          mock_p3_sub: 'डिजिटल मेनू व टेबल्स',
+          mock_p4_short: 'Vikka Mobile ERP',
+          mock_p4_sub: 'बिलिंग व थर्मल प्रिंट',
+          mock_workflow_title: 'एकात्मिक सॉफ्टवेअर कार्यप्रवाह',
+          mock_step_1: 'UI/UX आणि रचना',
+          mock_step_2: 'अ‍ॅप व API विकास',
+          mock_step_3: 'लाँच आणि सपोर्ट',
+          float_bilingual_title: 'EN व मराठी सपोर्ट',
+          float_bilingual_sub: 'सोपा स्थानिक अनुभव',
+          float_pay_title: 'UPI आणि Razorpay',
+          float_pay_sub: 'जलद पेमेंट सुविधा',
+
+          // Products Section
+          products_eyebrow: 'प्रमुख उत्पादने',
+          products_title: 'प्रत्यक्ष व्यवसायांसाठी <span class="text-warm-gradient">तयार केलेली अ‍ॅप्स</span>',
+          products_subtitle: 'मंडळे, सलून, रेस्टॉरंट आणि रिटेल दुकानांसाठी खास तयार केलेली आमची चार प्रमुख डिजिटल उत्पादने पहा.',
+          btn_product_details: 'सविस्तर माहिती',
+          modal_features_heading: 'प्रमुख वैशिष्ट्ये',
+          modal_cta_whatsapp: 'WhatsApp वर चौकशी करा',
+          modal_cta_visit: 'वेबसाइटला भेट द्या',
+
+          // Product 1
+          prod1_badge: 'स्मार्ट व्यवस्थापन',
+          prod1_title: 'वर्गणी मॅनेजर',
+          prod1_desc: 'पारदर्शक मंडळ व्यवस्थापनासाठी उत्सव वर्गणी आणि खर्च हिशोब ठेवण्याचे आधुनिक अ‍ॅप.',
+          prod1_f1: 'मल्टी-यूजर मंडळ व्यवस्थापन',
+          prod1_f2: 'वर्गणी संकलन',
+          prod1_f3: 'खर्च ट्रॅकिंग',
+          prod1_f4: 'PDF पावत्या',
+          prod1_f5: 'UPI QR पेमेंट्स',
+          prod1_f6: 'WhatsApp शेअरिंग',
+          prod1_f7: 'आर्थिक अहवाल',
+
+          // Product 2
+          prod2_badge: 'व्यवसाय ऑटोमेशन',
+          prod2_title: 'सलून अड्डा',
+          prod2_desc: 'ग्राहकांचा वेळ वाचवणारे सलून रांग व्यवस्थापन आणि ऑनलाइन अपॉइंटमेंट बुकिंग अ‍ॅप.',
+          prod2_f1: 'ऑनलाइन अपॉइंटमेंट बुकिंग',
+          prod2_f2: 'ग्राहक व्यवस्थापन',
+          prod2_f3: 'रांग (Queue) व्यवस्थापन',
+          prod2_f4: 'सेवा व्यवस्थापन',
+          prod2_f5: 'Razorpay पेमेंट इंटिग्रेशन',
+          prod2_f6: 'व्यवसाय डॅशबोर्ड',
+
+          // Product 3
+          prod3_badge: 'रेस्टॉरंट व्यवस्थापन',
+          prod3_title: 'विका रेस्टॉरंट',
+          prod3_desc: 'डिजिटल मेनूपासून किचन ऑर्डर आणि बिलिंगपर्यंत संपूर्ण रेस्टॉरंट व्यवस्थापन प्रणाली.',
+          prod3_f1: 'किचन ऑर्डर तिकीट (KOT)',
+          prod3_f2: 'डिजिटल मेनू',
+          prod3_f3: 'ग्राहक ऑर्डरिंग',
+          prod3_f4: 'टेबल व्यवस्थापन',
+          prod3_f5: 'ऑर्डर ट्रॅकिंग',
+          prod3_f6: 'बिलिंग आणि अहवाल',
+
+          // Product 4
+          prod4_badge: 'फ्लॅगशिप ERP',
+          prod4_title: 'विक्का मोबाईल ERP व रिटेल बिलिंग',
+          prod4_desc: 'दैनंदिन दुकानाच्या वेगवान व्यवस्थापनासाठी द्विभाषिक रिटेल बिलिंग आणि इन्व्हेंटरी अ‍ॅप.',
+          prod4_f1: 'मराठी आणि इंग्रजी इंटरफेस',
+          prod4_f2: 'रिटेल बिलिंग',
+          prod4_f3: 'इन्व्हेंटरी (साठा) व्यवस्थापन',
+          prod4_f4: 'बारकोड स्कॅनिंग',
+          prod4_f5: 'ब्लूटूथ थर्मल प्रिंटिंग',
+          prod4_f6: 'विक्री व खरेदी अहवाल',
+          prod4_f7: 'ग्राहक खातेवही (Ledger)',
+
+          // Services
+          services_eyebrow: 'आमच्या सेवा',
+          services_title: 'परिपूर्ण <span class="text-warm-gradient">डिजिटल अभियांत्रिकी</span>',
+          services_subtitle: 'मोबाईल अ‍ॅप्स आणि आधुनिक वेबसाइट्सपासून ते पेमेंट ऑटोमेशन व कस्टम ERP सॉफ्टवेअरपर्यंत विश्वासार्ह सेवा.',
+          srv1_title: 'कस्टम मोबाईल अ‍ॅप डेव्हलपमेंट',
+          srv1_desc: 'Flutter तंत्रज्ञानाच्या मदतीने जलद, आकर्षक आणि विश्वासार्ह Android व iOS मोबाईल अ‍ॅप्लिकेशन्स तयार केले जातात.',
+          srv2_title: 'वेब डेव्हलपमेंट',
+          srv2_desc: 'व्यावसायिक वेबसाइट्स, पोर्टफोलिओ, लँडिंग पेजेस आणि पूर्ण क्षमतेची SEO-अनुकूल वेब अ‍ॅप्लिकेशन्स.',
+          srv3_title: 'ERP व बिलिंग सॉफ्टवेअर',
+          srv3_desc: 'कस्टम बिलिंग, इन्व्हेंटरी व्यवस्थापन, बारकोड स्कॅनिंग, थर्मल प्रिंटिंग आणि संपूर्ण व्यवसाय नियंत्रण प्रणाली.',
+          srv4_title: 'पेमेंट व ऑटोमेशन इंटिग्रेशन',
+          srv4_desc: 'UPI QR पेमेंट्स, Razorpay गेटवे, WhatsApp संदेश सुविधा आणि कस्टम REST API चे सुरक्षित एकत्रीकरण.',
+
+          // About
+          about_eyebrow: 'VIKKA IT बद्दल',
+          about_title: 'व्यवसाय सोपे करणारे <span class="text-warm-gradient">आधुनिक तंत्रज्ञान.</span>',
+          about_desc: 'VIKKA IT SOLUTION KURKHEDA अशी उपयुक्त डिजिटल उत्पादने तयार करते जी व्यवसायांना अधिक स्मार्ट काम करण्यास, कामकाज कार्यक्षमतेने सांभाळण्यास आणि तंत्रज्ञानाच्या मदतीने प्रगती करण्यास मदत करतात.',
+          about_cap_1: 'सॉफ्टवेअर डेव्हलपमेंट',
+          about_cap_2: 'मोबाईल अ‍ॅप्लिकेशन्स',
+          about_cap_3: 'ERP आणि SaaS',
+          about_cap_4: 'व्यवसाय ऑटोमेशन',
+          about_cap_5: 'कस्टम वेब सोल्यूशन्स',
+
+          stats_heading: 'पडताळलेली माहिती',
+          stats_subheading: 'आमच्या सध्याच्या उत्पादन आणि सेवा पोर्टफोलिओचा अचूक आढावा',
+          stats_verified_tag: 'पडताळलेले',
+          stat1_label: 'प्रमुख उत्पादने',
+          stat1_note: 'वर्गणी, सलून अड्डा, विका रेस्टॉरंट व ERP',
+          stat2_label: 'मुख्य सेवा',
+          stat2_note: 'मोबाईल, वेब, ERP/बिलिंग व ऑटोमेशन',
+          stat3_label: 'समर्थित भाषा',
+          stat3_note: 'इंग्रजी आणि मराठी मूळ अनुभव',
+          stat4_label: 'मुख्य तंत्रज्ञान',
+          stat4_note: 'आधुनिक मोबाईल, क्लाउड, वेब व API स्टॅक',
+          location_text: 'कुरखेडा, महाराष्ट्र, भारत',
+
+          // Tech Stack
+          tech_eyebrow: 'तंत्रज्ञान स्टॅक',
+          tech_title: '<span class="text-warm-gradient">आधुनिक व विश्वासार्ह</span> साधनांचा वापर',
+          tech_subtitle: 'वेग, सुरक्षितता आणि दीर्घकालीन टिकाऊपणासाठी निवडलेली आधुनिक फ्रेमवर्क्स आणि क्लाउड सेवा.',
+
+          // Contact & Form
+          contact_eyebrow: 'प्रोजेक्ट सुरू करा',
+          contact_title: 'चला एकत्र <span class="text-warm-gradient">प्रभावी काहीतरी</span> घडवूया.',
+          contact_subtitle: 'खाली तुमची माहिती भरा. सबमिट केल्यावर WhatsApp मध्ये एक व्यवस्थित संदेश मसुदा उघडेल, जो तपासून तुम्ही आम्हाला पाठवू शकता.',
+          contact_wa_label: 'WhatsApp आणि फोन',
+          contact_web_label: 'वेबसाइट',
+          contact_loc_label: 'पत्ता',
+          contact_note: 'तुम्ही WhatsApp मधील Send बटण दाबल्यानंतरच तुमचा संदेश पाठवला जातो. कोणतीही माहिती सर्व्हरवर जतन केली जात नाही.',
+          form_heading: 'प्रोजेक्ट कोटेशनची विनंती करा',
+          form_subheading: 'तुमचा WhatsApp प्रोजेक्ट मसुदा तयार करण्यासाठी खालील माहिती भरा.',
+          form_name_label: 'पूर्ण नाव',
+          form_name_placeholder: 'तुमचे पूर्ण नाव लिहा',
+          form_phone_label: 'फोन / WhatsApp क्रमांक',
+          form_phone_placeholder: '+91 98XXXXXXXX',
+          form_type_label: 'व्यवसाय / अ‍ॅप प्रकार',
+          opt_default: 'सेवा किंवा उत्पादनाचा प्रकार निवडा',
+          opt_mobile: 'मोबाईल अ‍ॅप डेव्हलपमेंट',
+          opt_web: 'वेबसाइट डेव्हलपमेंट',
+          opt_erp: 'ERP सॉफ्टवेअर',
+          opt_billing: 'बिलिंग सॉफ्टवेअर',
+          opt_restaurant: 'रेस्टॉरंट व्यवस्थापन',
+          opt_salon: 'सलून व्यवस्थापन',
+          opt_custom: 'कस्टम सॉफ्टवेअर',
+          opt_other: 'इतर',
+          form_details_label: 'प्रोजेक्ट तपशील',
+          form_details_placeholder: 'तुमच्या व्यवसायाची गरज, आवश्यक वैशिष्ट्ये किंवा वेळेची मर्यादा येथे लिहा...',
+          form_submit: 'WhatsApp वर पुढे जा',
+          form_helper: 'तयार संदेशासह WhatsApp उघडेल',
+
+          // Validation & Toast Messages
+          err_name_required: 'कृपया तुमचे पूर्ण नाव लिहा (किमान २ अक्षरे).',
+          err_phone_invalid: 'कृपया वैध १० अंकी भारतीय मोबाईल क्रमांक लिहा (६–९ ने सुरू होणारा).',
+          err_type_required: 'कृपया व्यवसाय किंवा अ‍ॅपचा प्रकार निवडा.',
+          err_details_required: 'कृपया तुमच्या प्रोजेक्टबद्दल थोडक्यात माहिती लिहा (किमान १० अक्षरे).',
+          toast_title: 'WhatsApp मसुदा तयार आहे',
+          toast_message: 'तुमचा तयार संदेश WhatsApp मध्ये उघडला आहे. कृपया संदेश तपासा आणि पाठवण्यासाठी WhatsApp मध्ये Send वर क्लिक करा.',
+          toast_open_link: 'WhatsApp स्वतः उघडा',
+          social_soon_title: 'लवकरच येत आहे',
+          social_soon_msg: 'आमचे अधिकृत {network} पेज लवकरच सुरू होत आहे. तोपर्यंत WhatsApp वर थेट संपर्क साधा!',
+
+          // Footer & FAB
+          footer_about: 'वाढत्या व्यवसायांसाठी उपयुक्त मोबाईल अ‍ॅप्लिकेशन्स, स्मार्ट ERP व बिलिंग सिस्टीम, आधुनिक वेबसाइट्स आणि ऑटोमेशन सोल्यूशन्स.',
+          footer_quick_links: 'महत्त्वाच्या लिंक्स',
+          footer_products: 'उत्पादने',
+          footer_services: 'सेवा',
+          footer_services_list: 'Flutter अ‍ॅप्स · वेब डेव्हलपमेंट · ERP व बिलिंग · UPI व ऑटोमेशन',
+          footer_contact: 'संपर्क माहिती',
+          footer_copyright: '© २०२६ VIKKA IT SOLUTION KURKHEDA. सर्व हक्क राखीव.',
+          footer_tagline: 'कुरखेडा, महाराष्ट्र येथे अचूकतेने तयार केलेले.',
+          fab_label: 'WhatsApp',
+        },
+      };
+
+      /* -------------------------------------------------------------------
+         2. Product Metadata for Interactive Details Modal
+         ------------------------------------------------------------------- */
+      const productCatalog = {
+        vargani: {
+          icon: 'wallet',
+          badgeKey: 'prod1_badge',
+          titleKey: 'prod1_title',
+          descKey: 'prod1_desc',
+          featureKeys: ['prod1_f1', 'prod1_f2', 'prod1_f3', 'prod1_f4', 'prod1_f5', 'prod1_f6', 'prod1_f7'],
+          website: 'https://varganimanager.in',
+        },
+        salon: {
+          icon: 'scissors',
+          badgeKey: 'prod2_badge',
+          titleKey: 'prod2_title',
+          descKey: 'prod2_desc',
+          featureKeys: ['prod2_f1', 'prod2_f2', 'prod2_f3', 'prod2_f4', 'prod2_f5', 'prod2_f6'],
+          website: null,
+        },
+        restaurant: {
+          icon: 'utensils-crossed',
+          badgeKey: 'prod3_badge',
+          titleKey: 'prod3_title',
+          descKey: 'prod3_desc',
+          featureKeys: ['prod3_f1', 'prod3_f2', 'prod3_f3', 'prod3_f4', 'prod3_f5', 'prod3_f6'],
+          website: null,
+        },
+        erp: {
+          icon: 'scan-barcode',
+          badgeKey: 'prod4_badge',
+          titleKey: 'prod4_title',
+          descKey: 'prod4_desc',
+          featureKeys: ['prod4_f1', 'prod4_f2', 'prod4_f3', 'prod4_f4', 'prod4_f5', 'prod4_f6', 'prod4_f7'],
+          website: null,
+        },
+      };
+
+      let currentLang = 'en';
+      let activeModalProduct = null;
+      let toastTimer = null;
+
+      /* -------------------------------------------------------------------
+         3. Helpers
+         ------------------------------------------------------------------- */
+      function initIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+
+      function t(key) {
+        return (translations[currentLang] && translations[currentLang][key]) || translations.en[key] || '';
+      }
+
+      function showToast(title, message, fallbackUrl = null) {
+        const toast = document.getElementById('toast');
+        const toastTitle = document.getElementById('toastTitle');
+        const toastMessage = document.getElementById('toastMessage');
+        const fallbackLink = document.getElementById('toastFallbackLink');
+
+        toastTitle.textContent = title;
+        toastMessage.textContent = message;
+
+        if (fallbackUrl) {
+          fallbackLink.href = fallbackUrl;
+          fallbackLink.classList.remove('hidden');
+        } else {
+          fallbackLink.classList.add('hidden');
+        }
+
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('show');
+        }, fallbackUrl ? 9000 : 4800);
+      }
+
+      /* -------------------------------------------------------------------
+         4. Bilingual Language Switcher
+         ------------------------------------------------------------------- */
+      function applyLanguage(lang) {
+        currentLang = lang === 'mr' ? 'mr' : 'en';
+        document.documentElement.lang = currentLang;
+
+        try {
+          localStorage.setItem(STORAGE_KEY, currentLang);
+        } catch (_) {
+          // Ignore storage errors in restricted environments
+        }
+
+        // Update page title & meta description
+        document.title = t('page_title');
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', t('page_meta_desc'));
+
+        // Update toggle buttons
+        document.querySelectorAll('.lang-btn').forEach((btn) => {
+          const isActive = btn.dataset.lang === currentLang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', String(isActive));
+        });
+
+        // Update plain text elements
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.dataset.i18n;
+          const value = t(key);
+          if (value !== undefined) el.textContent = value;
+        });
+
+        // Update safe HTML headline elements
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const key = el.dataset.i18nHtml;
+          const value = t(key);
+          if (value !== undefined) el.innerHTML = value;
+        });
+
+        // Update placeholders
+        document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+          const key = el.dataset.i18nPlaceholder;
+          const value = t(key);
+          if (value !== undefined) el.setAttribute('placeholder', value);
+        });
+
+        // Refresh open modal content in the new language
+        if (activeModalProduct) {
+          populateProductModal(activeModalProduct);
+        }
+
+        // Clear stale inline error text so it updates cleanly if re-validated
+        clearFormErrors();
+      }
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const lang = btn.dataset.lang;
+          if (lang !== currentLang) applyLanguage(lang);
+        });
+      });
+
+      /* -------------------------------------------------------------------
+         5. Sticky Navbar Scroll State & Active Link Highlight
+         ------------------------------------------------------------------- */
+      const navbar = document.getElementById('navbar');
+      const navLinks = document.querySelectorAll('header nav .nav-link');
+      const sections = document.querySelectorAll('main section[id]');
+
+      function handleScroll() {
+        navbar.classList.toggle('scrolled', window.scrollY > 24);
+
+        const scrollPos = window.scrollY + 140;
+        let currentSection = 'home';
+        sections.forEach((sec) => {
+          if (sec.offsetTop <= scrollPos) {
+            currentSection = sec.id;
+          }
+        });
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${currentSection}`);
+        });
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      /* -------------------------------------------------------------------
+         6. Mobile Navigation Drawer
+         ------------------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuOpenIcon = document.getElementById('menuOpenIcon');
+      const menuCloseIcon = document.getElementById('menuCloseIcon');
+
+      function setMobileMenuOpen(isOpen) {
+        mobileMenu.classList.toggle('open', isOpen);
+        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+        menuOpenIcon.classList.toggle('hidden', isOpen);
+        menuCloseIcon.classList.toggle('hidden', !isOpen);
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.contains('open');
+        setMobileMenuOpen(!isOpen);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenuOpen(false));
+      });
+
+      /* -------------------------------------------------------------------
+         7. Product Details Modal
+         ------------------------------------------------------------------- */
+      const productModal = document.getElementById('productModal');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      function populateProductModal(productId) {
+        const item = productCatalog[productId];
+        if (!item) return;
+
+        document.getElementById('modalProductIcon').innerHTML = `<i data-lucide="${item.icon}" class="w-6 h-6"></i>`;
+        document.getElementById('modalProductBadge').textContent = t(item.badgeKey);
+        document.getElementById('modalProductTitle').textContent = t(item.titleKey);
+        document.getElementById('modalProductDesc').textContent = t(item.descKey);
+
+        const list = document.getElementById('modalProductFeatures');
+        list.innerHTML = '';
+        item.featureKeys.forEach((fKey) => {
+          const li = document.createElement('li');
+          li.className = 'flex items-start gap-2.5';
+          li.innerHTML = `<i data-lucide="check-circle-2" class="w-4 h-4 text-[#F97316] shrink-0 mt-0.5"></i><span>${t(fKey)}</span>`;
+          list.appendChild(li);
+        });
+
+        const productNameEn = translations.en[item.titleKey];
+        const waText =
+          currentLang === 'mr'
+            ? `नमस्कार VIKKA IT SOLUTION KURKHEDA,\n\nमला "${t(item.titleKey)}" या उत्पादनाबद्दल अधिक माहिती आणि कोटेशन हवे आहे.\nकृपया संपर्क साधावा.`
+            : `Hello VIKKA IT SOLUTION KURKHEDA,\n\nI would like to know more details and pricing for "${productNameEn}".\nPlease share more information.`;
+
+        document.getElementById('modalWhatsappBtn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`;
+
+        const webBtn = document.getElementById('modalWebsiteBtn');
+        if (item.website) {
+          webBtn.href = item.website;
+          webBtn.classList.remove('hidden');
+          webBtn.classList.add('inline-flex');
+        } else {
+          webBtn.classList.add('hidden');
+          webBtn.classList.remove('inline-flex');
+        }
+
+        initIcons();
+      }
+
+      function openProductModal(productId) {
+        activeModalProduct = productId;
+        populateProductModal(productId);
+        productModal.classList.add('open');
+        productModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeModalBtn.focus();
+      }
+
+      function closeProductModal() {
+        activeModalProduct = null;
+        productModal.classList.remove('open');
+        productModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.open-product-modal').forEach((btn) => {
+        btn.addEventListener('click', () => openProductModal(btn.dataset.product));
+      });
+
+      closeModalBtn.addEventListener('click', closeProductModal);
+      productModal.addEventListener('click', (e) => {
+        if (e.target === productModal) closeProductModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (activeModalProduct) closeProductModal();
+          if (mobileMenu.classList.contains('open')) setMobileMenuOpen(false);
+        }
+      });
+
+      /* -------------------------------------------------------------------
+         8. Social Placeholder Notices (No Broken Links)
+         ------------------------------------------------------------------- */
+      document.querySelectorAll('.social-placeholder').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const network = btn.dataset.network || 'Social';
+          showToast(t('social_soon_title'), t('social_soon_msg').replace('{network}', network));
+        });
+      });
+
+      document.getElementById('toastCloseBtn').addEventListener('click', () => {
+        document.getElementById('toast').classList.remove('show');
+      });
+
+      /* -------------------------------------------------------------------
+         9. Contact & Quote Form Validation + WhatsApp Dispatch
+         ------------------------------------------------------------------- */
+      const quoteForm = document.getElementById('quoteForm');
+      const fullNameInput = document.getElementById('fullName');
+      const phoneInput = document.getElementById('phone');
+      const businessTypeInput = document.getElementById('businessType');
+      const projectDetailsInput = document.getElementById('projectDetails');
+
+      function setFieldError(input, errorId, message) {
+        const errEl = document.getElementById(errorId);
+        if (message) {
+          input.classList.add('invalid');
+          input.setAttribute('aria-invalid', 'true');
+          errEl.textContent = message;
+          errEl.classList.remove('hidden');
+        } else {
+          input.classList.remove('invalid');
+          input.removeAttribute('aria-invalid');
+          errEl.textContent = '';
+          errEl.classList.add('hidden');
+        }
+      }
+
+      function clearFormErrors() {
+        setFieldError(fullNameInput, 'fullNameError', '');
+        setFieldError(phoneInput, 'phoneError', '');
+        setFieldError(businessTypeInput, 'businessTypeError', '');
+        setFieldError(projectDetailsInput, 'projectDetailsError', '');
+      }
+
+      // Validates Indian mobile numbers (accepts optional +91 / 91 / 0 prefix, spaces, or dashes)
+      function normalizeIndianPhone(raw) {
+        let digits = raw.replace(/[\s\-().]/g, '');
+        if (digits.startsWith('+91')) digits = digits.slice(3);
+        else if (digits.startsWith('91') && digits.length === 12) digits = digits.slice(2);
+        else if (digits.startsWith('0') && digits.length === 11) digits = digits.slice(1);
+        return /^[6-9]\d{9}$/.test(digits) ? `+91 ${digits}` : null;
+      }
+
+      [fullNameInput, phoneInput, businessTypeInput, projectDetailsInput].forEach((field) => {
+        field.addEventListener('input', () => {
+          field.classList.remove('invalid');
+          field.removeAttribute('aria-invalid');
+          const errEl = document.getElementById(`${field.id}Error`);
+          if (errEl) {
+            errEl.textContent = '';
+            errEl.classList.add('hidden');
+          }
+        });
+      });
+
+      quoteForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        clearFormErrors();
+
+        const nameVal = fullNameInput.value.trim();
+        const phoneNormalized = normalizeIndianPhone(phoneInput.value.trim());
+        const typeVal = businessTypeInput.value;
+        const detailsVal = projectDetailsInput.value.trim();
+
+        let firstInvalid = null;
+
+        if (nameVal.length < 2) {
+          setFieldError(fullNameInput, 'fullNameError', t('err_name_required'));
+          firstInvalid = firstInvalid || fullNameInput;
+        }
+        if (!phoneNormalized) {
+          setFieldError(phoneInput, 'phoneError', t('err_phone_invalid'));
+          firstInvalid = firstInvalid || phoneInput;
+        }
+        if (!typeVal) {
+          setFieldError(businessTypeInput, 'businessTypeError', t('err_type_required'));
+          firstInvalid = firstInvalid || businessTypeInput;
+        }
+        if (detailsVal.length < 10) {
+          setFieldError(projectDetailsInput, 'projectDetailsError', t('err_details_required'));
+          firstInvalid = firstInvalid || projectDetailsInput;
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          return;
+        }
+
+        // Get localized label for dropdown selection
+        const selectedOption = businessTypeInput.options[businessTypeInput.selectedIndex];
+        const typeDisplay = selectedOption ? selectedOption.textContent : typeVal;
+
+        const message =
+          currentLang === 'mr'
+            ? [
+                'नमस्कार VIKKA IT SOLUTION KURKHEDA,',
+                '',
+                'मी नवीन डिजिटल प्रोजेक्टसाठी कोटेशन विचारत आहे:',
+                '',
+                `*नाव:* ${nameVal}`,
+                `*फोन / WhatsApp:* ${phoneNormalized}`,
+                `*व्यवसाय / अ‍ॅप प्रकार:* ${typeDisplay}`,
+                `*प्रोजेक्ट तपशील:* ${detailsVal}`,
+                '',
+                'स्रोत: vikkaitsolution.in वेबसाइट',
+              ].join('\n')
+            : [
+                'Hello VIKKA IT SOLUTION KURKHEDA,',
+                '',
+                'I would like to request a quote for a new project:',
+                '',
+                `*Name:* ${nameVal}`,
+                `*Phone / WhatsApp:* ${phoneNormalized}`,
+                `*Business / App Type:* ${typeDisplay}`,
+                `*Project Details:* ${detailsVal}`,
+                '',
+                'Source: vikkaitsolution.in website',
+              ].join('\n');
+
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+        // Open WhatsApp in a new tab (user must press Send inside WhatsApp)
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+        // Honest toast notification with manual fallback link
+        showToast(t('toast_title'), t('toast_message'), waUrl);
+      });
+
+      /* -------------------------------------------------------------------
+         10. Scroll Reveal Animations via IntersectionObserver
+         ------------------------------------------------------------------- */
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      /* -------------------------------------------------------------------
+         11. Boot Application (Default Language: English)
+         ------------------------------------------------------------------- */
+      let savedLang = 'en';
+      try {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        if (stored === 'mr' || stored === 'en') savedLang = stored;
+      } catch (_) {
+        savedLang = 'en';
+      }
+
+      // Initialize Lucide icons when script loads
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => {
+          applyLanguage(savedLang);
+          initIcons();
+        });
+      } else {
+        applyLanguage(savedLang);
+        initIcons();
+      }
+      window.addEventListener('load', initIcons);
+    })();
+  </script>
+</body>
+</html>
